@@ -17,7 +17,7 @@ const instrumentSerif = Instrument_Serif({
 export const metadata: Metadata = {
   title: "Lunaris — Moon Phase Clock",
   description:
-    "A moon phase clock designed as home decor. Lunaris tracks the 29.5-day lunar cycle with silent quartz movement and honest materials.",
+    "A moon phase lamp-and-clock designed as home decor. Lunaris tracks the moon's phases with silent quartz movement and honest materials.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

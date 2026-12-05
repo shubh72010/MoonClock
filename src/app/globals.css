@@ -97,3 +97,32 @@ body {
     transition: none;
   }
 }
+
+/* FAQ open/close animation */
+details .faq-body {
+  display: grid !important;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 420ms cubic-bezier(0.22, 1, 0.36, 1), opacity 300ms ease;
+}
+details[open] .faq-body {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+details .faq-body > div {
+  overflow: hidden;
+  min-height: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  details .faq-body {
+    transition: none;
+  }
+}
+details .faq-body > div {
+  transform: translateY(-6px);
+  transition: transform 320ms ease;
+}
+details[open] .faq-body > div {
+  transform: translateY(0);
+}

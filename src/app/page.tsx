@@ -1,12 +1,11 @@
 import type { CSSProperties } from "react";
+import { FaqList } from "./faq-list";
 import { Reveal } from "./reveal";
 
 const specs = [
   { label: "Diameter", value: "30 cm" },
   { label: "Depth", value: "4.2 cm" },
   { label: "Movement", value: "Silent quartz" },
-  { label: "Moon display", value: "29.5-day lunar cycle" },
-  { label: "Materials", value: "Oak veneer, brushed brass, mineral glass" },
   { label: "Power", value: "1 × AA battery" },
 ];
 
@@ -17,26 +16,30 @@ const valuePoints = [
   },
   {
     label: "Value proposition",
-    text: "Lunaris combines two purchases into one: a wall clock and a decorative statement piece. It keeps accurate time while adding a distinctive moon-phase feature no ordinary clock offers.",
+    text: "Lunaris combines two purchases into one: a wall clock and a decorative statement piece. It keeps accurate time while adding a moon-phase feature no ordinary clock offers.",
   },
   {
-    label: "Price rationale",
-    text: "At $149, the price reflects material quality (oak, brass, mineral glass), silent quartz movement, and the added moon-phase mechanism. It sits below luxury decor clocks while feeling premium.",
+    label: "Cost & production",
+    text: "Priced at ₹1,299 (cost ₹950, margin ~₹350) with a simple, reliable quartz movement — keeping production cost-effective and efficient.",
+  },
+  {
+    label: "Employment & impact",
+    text: "The plan is to hand-assemble and pack each clock, creating labour-intensive work at the finishing stage. It’s designed to last with a replaceable battery and repairable parts, making it a better choice for the environment than disposable decor.",
   },
 ];
 
 const faqs = [
   {
     q: "Does the moon phase actually track the lunar cycle?",
-    a: "Yes. The lower display advances through the 29.5-day lunar cycle, showing the moon as it waxes and wanes.",
+    a: "Yes. The display advances with the moon's phases, mirroring the sky.",
   },
   {
     q: "Is the clock silent?",
-    a: "Yes. Lunaris uses a silent quartz movement, so there is no ticking.",
+    a: "Yes. The silent quartz movement means there's no ticking at all — just the moon-phase display doing its work.",
   },
   {
     q: "What makes it different from a normal clock?",
-    a: "A normal clock only tells time. Lunaris also works as home decor, with a moon-phase display and materials chosen to look good on a wall, not just be useful.",
+    a: "A normal clock only tells time. Lunaris adds a real moon-phase display and decor-grade materials, so it works as both a timepiece and home decor.",
   },
 ];
 
@@ -59,7 +62,7 @@ export default function Home() {
 
       <main>
         {/* Hero */}
-        <section className="relative min-h-[92svh] overflow-hidden bg-night text-white">
+        <section className="relative min-h-[100svh] overflow-hidden bg-night text-white">
           <img
             src="https://images.unsplash.com/photo-1479090793912-eb9929f4fdb2?w=1800&q=80&auto=format&fit=crop&cs=srgb"
             alt="The moon against a dark night sky"
@@ -68,7 +71,7 @@ export default function Home() {
           />
           <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(10,10,10,0.72)_0%,rgba(10,10,10,0.42)_38%,rgba(10,10,10,0.18)_100%)]" />
           <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(10,10,10,0.28)_0%,rgba(10,10,10,0.0)_30%,rgba(10,10,10,0.35)_100%)]" />
-          <div className="relative mx-auto flex min-h-[92svh] max-w-[1400px] flex-col justify-end px-6 pb-14 pt-32 sm:px-10 sm:pb-20">
+          <div className="relative mx-auto flex min-h-[100svh] max-w-[1400px] flex-col justify-end px-6 pb-12 pt-32 sm:px-10 sm:pb-20">
             <p className="hero-rise text-[12px] tracking-[0.24em] text-white/70 uppercase">
               Moon phase clock / home decor
             </p>
@@ -79,13 +82,13 @@ export default function Home() {
             </h1>
             <div className="hero-rise hero-rise-d2 mt-10 flex max-w-2xl flex-col gap-8 sm:flex-row sm:items-end sm:justify-between">
               <p className="max-w-md text-[16px] leading-[1.85] text-white/78 sm:text-[17px]">
-                Lunaris brings the 29.5-day lunar cycle into the home. A quiet,
-                functional object made for rooms that value calm over clutter.
+                Lunaris brings the moon home — a quiet lamp-and-clock for rooms
+                that value calm over clutter.
               </p>
               <div className="shrink-0">
-                <p className="font-serif text-[32px] tracking-[-0.02em] text-white">$149</p>
+                <p className="font-serif text-[32px] tracking-[-0.02em] text-white">₹1,299</p>
                 <a
-                  href="#value"
+                  href="#product"
                   className="group mt-3 inline-flex items-center gap-3 text-[13px] tracking-[0.04em] text-white/85 transition-colors hover:text-white"
                 >
                   <span className="border-b border-white/40 pb-0.5 transition-colors group-hover:border-white">See the product</span>
@@ -115,7 +118,6 @@ export default function Home() {
                 dedicated display.
               </p>
               <p className="mt-5 max-w-md text-[16px] leading-[1.9] text-muted">
-                The materials are honest: oak, brushed brass, and mineral glass.
                 Nothing loud, nothing disposable. Just a well-made object that gives
                 a room a point of interest.
               </p>
@@ -134,6 +136,27 @@ export default function Home() {
                 className="img-hover absolute inset-0 h-full w-full object-cover"
                 loading="lazy"
               />
+            </div>
+          </div>
+        </section>
+
+        {/* How it works */}
+        <section className="px-6 py-20 sm:px-10 sm:py-28">
+          <div className="mx-auto max-w-[1400px]">
+            <div className="grid gap-10 lg:grid-cols-[0.42fr_0.58fr] lg:items-end lg:gap-16" data-reveal>
+              <div>
+                <p className="text-[12px] tracking-[0.22em] text-muted uppercase">How it works</p>
+                <h2 className="mt-6 font-serif text-[42px] leading-[1.0] tracking-[-0.03em] text-ink sm:text-[58px]">
+                  The moon,
+                  <br />
+                  on schedule.
+                </h2>
+              </div>
+              <p className="max-w-2xl text-[16px] leading-[1.9] text-muted">
+                Beneath the clock face sits a moon-phase display. As days pass, it
+                moves with the moon — a
+                small detail that makes Lunaris feel alive, not static.
+              </p>
             </div>
           </div>
         </section>
@@ -195,16 +218,16 @@ export default function Home() {
               </div>
               <div className="lg:pt-10">
                 <p className="max-w-2xl text-[17px] leading-[1.9] text-muted">
-                  Lunaris is sold at <span className="text-ink">$149</span>. The
-                  price is based on what the product offers: reliable timekeeping,
-                  a real moon-phase feature, and materials that make it worth
-                  displaying. It gives buyers function and decor in a single
-                  purchase.
+                  Lunaris is sold at <span className="text-ink">₹1,299</span> — a
+                  price that balances quality and affordability. It’s a
+                  sellable, eco-friendly home decor product that gives buyers
+                  function and beauty in one purchase, while supporting
+                  hands-on assembly work.
                 </p>
               </div>
             </div>
 
-            <div className="mt-14 grid gap-12 lg:grid-cols-3 lg:gap-10">
+            <div className="mt-14 grid gap-10 sm:grid-cols-2 xl:grid-cols-4 xl:gap-10">
               {valuePoints.map((point, i) => (
                 <div key={point.label} data-reveal style={{ "--delay": `${i * 100}ms` } as CSSProperties}>
                   <p className="text-[12px] tracking-[0.18em] text-brass uppercase">{point.label}</p>
@@ -213,20 +236,41 @@ export default function Home() {
               ))}
             </div>
 
-            <div className="mt-16 grid gap-px bg-line lg:grid-cols-[1fr_auto]" data-reveal>
-              <div className="bg-stone p-8 sm:p-10">
-                <p className="text-[12px] tracking-[0.18em] text-muted uppercase">What you get</p>
+            <div className="mt-16 grid gap-px bg-line md:grid-cols-2" data-reveal>
+              <div className="bg-[#efeeea] p-8 shadow-md sm:p-10">
+                <p className="text-[12px] tracking-[0.18em] text-muted uppercase">An ordinary wall clock</p>
+                <ul className="mt-6 space-y-4 text-[15px] leading-[1.7] text-muted">
+                  <li className="flex gap-3"><span className="mt-[10px] h-px w-3 shrink-0 bg-[#b8b6b0]" />Tells the time</li>
+                  <li className="flex gap-3"><span className="mt-[10px] h-px w-3 shrink-0 bg-[#b8b6b0]" />Usually plain or purely functional</li>
+                  <li className="flex gap-3"><span className="mt-[10px] h-px w-3 shrink-0 bg-[#b8b6b0]" />One purpose</li>
+                  <li className="flex gap-3"><span className="mt-[10px] h-px w-3 shrink-0 bg-[#b8b6b0]" />Easy to ignore</li>
+                </ul>
+              </div>
+              <div className="bg-stone p-8 shadow-md sm:p-10">
+                <p className="text-[12px] tracking-[0.18em] text-brass uppercase">Lunaris</p>
+                <ul className="mt-6 space-y-4 text-[15px] leading-[1.7] text-ink">
+                  <li className="flex gap-3"><span className="mt-[10px] h-px w-3 shrink-0 bg-brass" />Tells the time with silent quartz movement</li>
+                  <li className="flex gap-3"><span className="mt-[10px] h-px w-3 shrink-0 bg-brass" />Tracks the real moon cycle</li>
+                  <li className="flex gap-3"><span className="mt-[10px] h-px w-3 shrink-0 bg-brass" />Works as decor and a timepiece</li>
+                  <li className="flex gap-3"><span className="mt-[10px] h-px w-3 shrink-0 bg-brass" />A conversation piece with practical use</li>
+                </ul>
+              </div>
+            </div>
+
+            <div className="mt-px grid gap-px bg-line lg:grid-cols-[1fr_auto]" data-reveal>
+              <div className="bg-stone p-8 shadow-md sm:p-10">
+                <p className="text-[12px] tracking-[0.18em] text-muted uppercase">Planned package</p>
                 <ul className="mt-6 grid gap-3 text-[15px] text-ink sm:grid-cols-2 sm:gap-x-10">
                   <li className="flex gap-3"><span className="mt-[9px] h-px w-3 shrink-0 bg-brass" />Lunaris moon phase clock</li>
                   <li className="flex gap-3"><span className="mt-[9px] h-px w-3 shrink-0 bg-brass" />Silent quartz movement</li>
-                  <li className="flex gap-3"><span className="mt-[9px] h-px w-3 shrink-0 bg-brass" />AA battery included</li>
+                  <li className="flex gap-3"><span className="mt-[9px] h-px w-3 shrink-0 bg-brass" />Replaceable AA battery</li>
                   <li className="flex gap-3"><span className="mt-[9px] h-px w-3 shrink-0 bg-brass" />Wall mount kit</li>
                 </ul>
               </div>
-              <div className="flex flex-col justify-center bg-stone p-8 sm:p-10 lg:min-w-[320px]">
-                <p className="text-[12px] tracking-[0.18em] text-muted uppercase">Price</p>
-                <p className="mt-3 font-serif text-[56px] leading-none tracking-[-0.03em] text-ink">$149</p>
-                <p className="mt-4 text-[14px] leading-[1.7] text-muted">Free shipping. 30-day returns.</p>
+              <div className="flex flex-col justify-center bg-stone p-8 shadow-md sm:p-10 lg:min-w-[320px]">
+                <p className="text-[12px] tracking-[0.18em] text-muted uppercase">Planned price</p>
+                <p className="mt-3 font-serif text-[56px] leading-none tracking-[-0.03em] text-ink">₹1,299</p>
+                <p className="mt-4 text-[14px] leading-[1.7] text-muted">Priced to cover materials and hand assembly while staying affordable.</p>
               </div>
             </div>
           </div>
@@ -243,22 +287,8 @@ export default function Home() {
                 details.
               </h2>
             </div>
-            <div className="divide-y divide-line border-y border-line" data-reveal style={{ "--delay": "100ms" } as CSSProperties}>
-              {faqs.map((faq) => (
-                <details key={faq.q} className="group py-6">
-                  <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-[17px] leading-[1.5] text-ink">
-                    <span className="transition-colors group-hover:text-brass">{faq.q}</span>
-                    <span className="mt-1 shrink-0 text-muted transition-transform duration-300 group-open:rotate-45" aria-hidden="true">
-                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                        <path d="M12 5v14M5 12h14" stroke="currentColor" strokeWidth="1.1" />
-                      </svg>
-                    </span>
-                  </summary>
-                  <p className="mt-4 max-w-2xl pr-8 text-[15px] leading-[1.85] text-muted">
-                    {faq.a}
-                  </p>
-                </details>
-              ))}
+            <div data-reveal style={{ "--delay": "100ms" } as CSSProperties}>
+              <FaqList items={faqs} />
             </div>
           </div>
         </section>
@@ -272,22 +302,16 @@ export default function Home() {
               </p>
               <p className="mt-3 text-[15px] text-muted">A moon phase clock for calm interiors.</p>
             </div>
-            <a
-              href="mailto:orders@lunaris.clock?subject=Lunaris%20Moon%20Clock%20Order&body=Hi%2C%20I%27d%20like%20to%20order%20a%20Lunaris%20Moon%20Clock."
-              className="group inline-flex items-center gap-3 border-b border-ink pb-1 text-[14px] text-ink transition-colors hover:text-brass hover:border-brass"
-            >
-              Order by email
-              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" className="transition-transform duration-300 group-hover:translate-x-1">
-                <path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" strokeWidth="1.1" />
-              </svg>
-            </a>
+            <p className="text-[13px] tracking-[0.04em] text-muted">
+              Economics project product concept
+            </p>
           </div>
         </section>
       </main>
 
       <footer className="px-6 pb-10 sm:px-10">
         <div className="mx-auto flex max-w-[1400px] flex-col gap-3 border-t border-line pt-6 text-[12px] text-muted sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 Lunaris. Product concept for an Economics project.</p>
+          <p>© 2026 Lunaris. Economics project for Neelu Chibba mam&apos;s class.</p>
           <p>Moon imagery via Unsplash.</p>
         </div>
       </footer>
