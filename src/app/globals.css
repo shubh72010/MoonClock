@@ -98,6 +98,15 @@ body {
   }
 }
 
+@keyframes twinkle {
+  0%, 100% { opacity: 0.25; }
+  50% { opacity: 0.95; }
+}
+.clock-star {
+  opacity: 0.3;
+  animation: twinkle 3.8s ease-in-out infinite;
+}
+
 /* FAQ open/close animation */
 details .faq-body {
   display: grid !important;
@@ -117,6 +126,10 @@ details .faq-body > div {
 @media (prefers-reduced-motion: reduce) {
   details .faq-body {
     transition: none;
+  }
+  .clock-star {
+    animation: none;
+    opacity: 0.55;
   }
 }
 details .faq-body > div {

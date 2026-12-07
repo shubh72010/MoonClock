@@ -15,9 +15,24 @@ const instrumentSerif = Instrument_Serif({
 });
 
 export const metadata: Metadata = {
-  title: "Lunaris — Moon Phase Clock",
+  metadataBase: new URL("https://themoonclock.vercel.app"),
+  title: "Moon Clock — Moon-Inspired Clock",
   description:
-    "A moon phase lamp-and-clock designed as home decor. Lunaris tracks the moon's phases with silent quartz movement and honest materials.",
+    "A moon-inspired lamp-and-clock designed as home decor. Moon Clock pairs silent quartz movement with honest materials.",
+  openGraph: {
+    title: "Moon Clock — Moon-Inspired Clock",
+    description:
+      "A moon-inspired lamp-and-clock designed as home decor. Moon Clock pairs silent quartz movement with honest materials.",
+    url: "https://themoonclock.vercel.app",
+    siteName: "Moon Clock",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Moon Clock — Moon-Inspired Clock",
+    description:
+      "A moon-inspired lamp-and-clock designed as home decor. Moon Clock pairs silent quartz movement with honest materials.",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
