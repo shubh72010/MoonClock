@@ -84,9 +84,9 @@ export default function Home() {
             aria-hidden="true"
             className="watermark-in pointer-events-none absolute inset-0 z-0 overflow-clip select-none"
           >
-            <div className="sticky top-[calc(100vh-13vw)]">
+            <div className="sticky top-[calc(100vh-10vw)] sm:top-[calc(100vh-13vw)]">
               <div data-parallax="-0.05">
-                <p className="text-center text-[20vw] leading-[0.8] font-bold tracking-[-0.05em] whitespace-nowrap text-ink/[0.06]">
+                <p className="text-center text-[20vw] leading-[0.8] font-bold tracking-[-0.05em] whitespace-nowrap text-ink/[0.08]">
                   moonlight
                 </p>
               </div>
@@ -94,10 +94,10 @@ export default function Home() {
           </div>
 
         {/* Hero — Essentia layout: huge sans headline, floating product */}
-        <section className="relative overflow-hidden px-6 pt-10 sm:px-10 sm:pt-16">
+        <section className="relative overflow-hidden px-6 pt-6 sm:px-10 sm:pt-16">
 
           <div className="relative z-10 mx-auto max-w-[1400px]">
-            <h1 className="max-w-5xl font-sans text-[54px] leading-[0.98] font-medium tracking-[-0.04em] text-ink sm:text-[88px] lg:text-[122px]">
+            <h1 className="max-w-5xl font-sans text-[clamp(34px,10vw,54px)] leading-[0.98] font-medium tracking-[-0.04em] text-ink sm:text-[clamp(54px,9.5vw,88px)] lg:text-[122px]">
               <span className="word-in">A</span>{" "}
               <span className="word-in" style={{ "--d": "0.07s" } as CSSProperties}>clock</span>{" "}
               <span className="word-in" style={{ "--d": "0.14s" } as CSSProperties}>that</span>
@@ -112,7 +112,7 @@ export default function Home() {
               </em>
             </h1>
 
-            <div className="mt-10 flex flex-col gap-8 sm:flex-row sm:items-end sm:justify-between">
+            <div className="mt-6 flex flex-col gap-5 sm:mt-10 sm:flex-row sm:items-end sm:justify-between">
               <div className="hero-rise hero-rise-d1 order-2 sm:order-1">
                 <div className="flex flex-wrap gap-2">
                   <span className="rounded-full border border-ink/10 bg-white/50 px-3.5 py-1.5 text-[13px] text-ink/80">
@@ -126,18 +126,18 @@ export default function Home() {
                   Moon-inspired wall clock · Economics project concept
                 </p>
               </div>
-              <p className="hero-rise hero-rise-d2 order-1 max-w-sm text-[20px] leading-[1.3] font-medium tracking-[-0.01em] text-ink sm:order-2 sm:text-right sm:text-[24px]">
+              <p className="hero-rise hero-rise-d2 order-1 max-w-sm text-[17px] leading-[1.35] font-medium tracking-[-0.01em] text-ink sm:order-2 sm:text-right sm:text-[24px]">
                 Most clocks tell time. Most decor does nothing. This one does
                 both — quietly.
               </p>
             </div>
 
-            <div className="relative z-10 mt-6 flex justify-center sm:-mt-10 lg:-mt-16">
+            <div className="relative z-10 mt-4 flex justify-center sm:-mt-10 lg:-mt-16">
               <div data-parallax="0.07">
                 <div className="product-in">
                   <ClockProduct
                     bare
-                    className="w-[min(80vw,380px)] sm:w-[min(56vw,520px)]"
+                    className="w-[min(88vw,400px)] sm:w-[min(56vw,520px)]"
                   />
                 </div>
               </div>
@@ -161,7 +161,7 @@ export default function Home() {
 
             <div className="mt-16 grid gap-14 lg:mt-24 lg:grid-cols-2 lg:gap-20">
               <div className="flex justify-center lg:sticky lg:top-36 lg:self-start">
-                <div data-parallax="-0.05">
+                <div data-progress data-drift-y="170">
                   <ClockProduct
                     bare
                     className="w-[min(68vw,300px)] sm:w-[min(50vw,420px)]"
