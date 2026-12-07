@@ -1,12 +1,14 @@
 @import "tailwindcss";
 
 :root {
-  --stone: #f6f5f2;
+  /* Locked palette: cream/ink neutrals (muted+line are ink tints),
+     brass = accent on light, sage = accent on dark and fills. */
+  --stone: #faf7f0;
   --ink: #1a1a18;
   --muted: #5f5f5a;
   --line: #d9d7d2;
   --brass: #8c7a5b;
-  --night: #111214;
+  --sage: #dfe7d2;
 }
 
 @theme inline {
@@ -15,13 +17,14 @@
   --color-muted: var(--muted);
   --color-line: var(--line);
   --color-brass: var(--brass);
-  --color-night: var(--night);
+  --color-sage: var(--sage);
   --font-sans: var(--font-dm-sans);
   --font-serif: var(--font-instrument-serif);
 }
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 88px;
 }
 
 body {
@@ -33,7 +36,7 @@ body {
 
 ::selection {
   background: #1a1a18;
-  color: #f6f5f2;
+  color: #faf7f0;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -135,6 +138,74 @@ details .faq-body > div {
 details .faq-body > div {
   transform: translateY(-6px);
   transition: transform 320ms ease;
+}
+
+/* Essentia blur-in text system, observed in its source:
+   per-word spans start opacity .001 / blur(5px) / translateY(10px),
+   then resolve sharp in place. 168 elements on essentia.framer.media. */
+@keyframes blurIn {
+  from { opacity: 0.001; filter: blur(5px); transform: translateY(10px); }
+  to { opacity: 1; filter: blur(0); transform: translateY(0); }
+}
+.word-in {
+  display: inline-block;
+  animation: blurIn 1s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: var(--d, 0s);
+}
+.blur-in {
+  opacity: 0.001;
+  filter: blur(5px);
+  transform: translateY(10px);
+  transition:
+    opacity 1s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 1s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 1s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--delay, 0ms);
+}
+.blur-in.is-visible {
+  opacity: 1;
+  filter: blur(0);
+  transform: translateY(0);
+}
+@keyframes productIn {
+  from { opacity: 0; transform: translateY(28px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.product-in {
+  animation: productIn 1.15s cubic-bezier(0.22, 1, 0.36, 1) 0.55s both;
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.watermark-in {
+  animation: fadeIn 1.4s ease 0.35s both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .word-in, .product-in, .watermark-in { animation: none; }
+  .blur-in { opacity: 1; filter: none; transform: none; transition: none; }
+}
+
+/* Essentia-style floating product + JS parallax (see reveal.tsx) */
+[data-parallax] {
+  will-change: transform;
+}
+@keyframes floaty {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+.floaty {
+  animation: floaty 6s ease-in-out infinite;
+}
+/* Photos are forced toward the palette: night shots B&W, interiors warm-muted. */
+.photo-duo {
+  filter: grayscale(1) contrast(1.06) brightness(0.9);
+}
+.photo-warm {
+  filter: saturate(0.72) sepia(0.22) contrast(1.02);
+}
+@media (prefers-reduced-motion: reduce) {
+  .floaty { animation: none; }
 }
 details[open] .faq-body > div {
   transform: translateY(0);

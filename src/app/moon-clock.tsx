@@ -20,7 +20,13 @@ const stars: [number, number, number, number][] = [
   [42, 96, 0.7, 1.7],
 ];
 
-export function MoonClock() {
+export function MoonClock({
+  showCaption = true,
+  className = "max-w-[340px]",
+}: {
+  showCaption?: boolean;
+  className?: string;
+}) {
   const [now, setNow] = useState<Date | null>(null);
   const [crescent, setCrescent] = useState(false);
 
@@ -47,7 +53,7 @@ export function MoonClock() {
     : null;
 
   return (
-    <figure className="mx-auto w-full max-w-[340px]">
+    <figure className={`mx-auto w-full ${className}`}>
       <button
         type="button"
         onClick={() => setCrescent((v) => !v)}
@@ -67,7 +73,7 @@ export function MoonClock() {
             </clipPath>
           </defs>
 
-        <circle cx="100" cy="100" r="99" fill="#111214" />
+        <circle cx="100" cy="100" r="99" fill="#1a1a18" />
         <circle cx="100" cy="100" r="99" fill="none" stroke="#8c7a5b" strokeOpacity="0.4" />
 
         {stars.map(([x, y, r, delay]) => (
@@ -119,6 +125,7 @@ export function MoonClock() {
         </svg>
       </button>
 
+      {showCaption && (
       <figcaption className="mt-5 text-center">
         <p className="font-serif text-[18px] tracking-[-0.01em] text-ink">
           {crescent
@@ -136,6 +143,7 @@ export function MoonClock() {
           {crescent ? "tap again" : "tap the moon"}
         </p>
       </figcaption>
+      )}
     </figure>
   );
 }
