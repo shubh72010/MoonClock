@@ -84,7 +84,7 @@ export default function Home() {
 
       <main id="top">
         {/* One unified watermark pinned behind hero + story (Essentia does this) */}
-        <div className="relative overflow-clip">
+        <div className="relative -mt-[60px] overflow-clip sm:-mt-[68px]">
           <div
             aria-hidden="true"
             className="watermark-in pointer-events-none absolute inset-0 z-0 hidden overflow-clip select-none md:block"
@@ -101,7 +101,7 @@ export default function Home() {
         {/* Hero — Essentia layout: huge sans headline, floating product */}
         <section
           data-hero
-          className="relative overflow-clip bg-[#000] px-6 pt-8 pb-10 sm:px-10 sm:pt-16 sm:pb-14"
+          className="relative overflow-clip bg-[#000] px-6 pt-[92px] pb-10 sm:px-10 sm:pt-[132px] sm:pb-14"
         >
           {/* grain texture + vignette */}
           <div

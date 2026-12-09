@@ -217,12 +217,12 @@ details[open] .faq-body > div {
   background-size: 140px 140px;
 }
 
-/* Header: dark tint while hero is in view */
+/* Header: transparent while hero is in view, so the hero black runs under it */
 [data-site-header].on-hero {
-  background-color: rgba(0, 0, 0, 0.78);
+  background-color: transparent;
   border-bottom-color: #000;
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
 }
 [data-site-header].on-hero .brand-mark,
 [data-site-header].on-hero .brand-mark span {
