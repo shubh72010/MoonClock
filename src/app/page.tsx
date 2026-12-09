@@ -596,6 +596,11 @@ export default function Home() {
               className="photo-duo absolute inset-x-0 top-[-15%] h-[130%] w-full object-cover"
             />
             <div className="absolute inset-0 bg-ink/40" />
+            {/* fade the photo out at the bottom so the footer blend starts dark */}
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-x-0 bottom-0 h-56 bg-gradient-to-t from-black/80 to-transparent"
+            />
             <div data-progress data-drift-y="64" className="relative px-6 text-center">
               <p className="text-[12px] font-medium tracking-[0.28em] text-sage uppercase">
                 Moon Clock™
@@ -621,23 +626,26 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="relative overflow-hidden bg-ink px-6 text-stone sm:px-10">
-        {/* blurred bleed of the closing-band photo into the footer */}
-        <div aria-hidden="true" className="absolute inset-0 overflow-hidden">
+      <footer className="relative z-10 -mt-28 overflow-hidden bg-black bg-[linear-gradient(to_bottom,transparent_0%,rgba(0,0,0,0.6)_48px,black_112px)] px-6 text-stone sm:px-10">
+        {/* blurred bleed of the closing-band photo into the footer, faded in over the band */}
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 overflow-hidden [mask-image:linear-gradient(to_bottom,transparent_0%,black_20%)]"
+        >
           <img
             src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=1800&q=80&auto=format&fit=crop&cs=srgb"
             alt=""
             loading="lazy"
-            className="photo-duo h-[115%] w-full scale-110 object-cover opacity-55 blur-2xl"
+            className="photo-duo absolute inset-x-0 -top-[18%] h-[170%] w-full scale-110 object-cover object-top opacity-60 blur-2xl"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/35 via-black/78 to-black" />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/65 to-black" />
         </div>
         {/* grain texture, matches the hero */}
         <div
           aria-hidden="true"
           className="hero-grain pointer-events-none absolute inset-0 opacity-[0.3] mix-blend-overlay"
         />
-        <div className="relative mx-auto flex max-w-[1400px] flex-col items-center gap-5 border-t border-white/10 pt-14 text-center sm:pt-20">
+        <div className="relative mx-auto flex max-w-[1400px] flex-col items-center gap-5 pt-44 text-center sm:pt-52">
           <p className="text-[16vw] leading-none font-bold tracking-[-0.04em] whitespace-nowrap text-stone sm:text-[10vw]">
             Moon Clock<span className="align-super text-[3.5vw] font-medium sm:text-[2vw]">™</span>
           </p>
@@ -668,7 +676,7 @@ export default function Home() {
 
         {/* giant cropped wordmark, Framer-footer style */}
         <div aria-hidden="true" data-progress data-drift-x="60" className="relative mt-6 select-none sm:mt-8">
-          <p className="translate-y-[30%] text-center text-[19vw] leading-[0.78] font-bold tracking-[-0.05em] whitespace-nowrap text-white/[0.13] sm:text-[21vw]">
+          <p className="translate-y-[10%] text-center text-[19vw] leading-[0.78] font-bold tracking-[-0.05em] whitespace-nowrap text-white/[0.17] sm:text-[21vw]">
             moonlight
           </p>
         </div>
