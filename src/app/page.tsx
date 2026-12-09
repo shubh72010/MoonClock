@@ -96,10 +96,10 @@ export default function Home() {
           </div>
 
         {/* Hero — Essentia layout: huge sans headline, floating product */}
-        <section className="relative px-6 pt-6 pb-6 sm:px-10 sm:pt-16 sm:pb-0">
+        <section className="relative overflow-clip bg-ink px-6 pt-8 pb-10 sm:px-10 sm:pt-16 sm:pb-14">
 
           <div className="relative z-10 mx-auto max-w-[1400px]">
-            <h1 className="max-w-5xl font-sans text-[clamp(34px,10vw,54px)] leading-[0.98] font-medium tracking-[-0.04em] text-ink sm:text-[clamp(54px,9.5vw,88px)] lg:text-[122px]">
+            <h1 className="max-w-5xl font-sans text-[clamp(34px,10vw,54px)] leading-[0.98] font-medium tracking-[-0.04em] text-stone sm:text-[clamp(54px,9.5vw,88px)] lg:text-[122px]">
               <span className="word-in">A</span>{" "}
               <span className="word-in" style={{ "--d": "0.07s" } as CSSProperties}>clock</span>{" "}
               <span className="word-in" style={{ "--d": "0.14s" } as CSSProperties}>that</span>
@@ -107,7 +107,7 @@ export default function Home() {
               <span className="word-in" style={{ "--d": "0.21s" } as CSSProperties}>follows</span>{" "}
               <span className="word-in" style={{ "--d": "0.28s" } as CSSProperties}>the</span>{" "}
               <em
-                className="word-in font-serif font-normal text-brass italic"
+                className="word-in font-serif font-normal text-sage italic"
                 style={{ "--d": "0.38s" } as CSSProperties}
               >
                 moon.
@@ -117,26 +117,35 @@ export default function Home() {
             <div className="mt-6 flex flex-col gap-5 sm:mt-10 sm:flex-row sm:items-end sm:justify-between">
               <div className="hero-rise hero-rise-d1 order-2 hidden sm:order-1 sm:block">
                 <div className="flex flex-wrap gap-2">
-                  <span className="rounded-full border border-ink/10 bg-white/50 px-3.5 py-1.5 text-[13px] text-ink/80">
+                  <span className="rounded-full border border-white/12 bg-white/6 px-3.5 py-1.5 text-[13px] text-white/78">
                     30 cm across
                   </span>
-                  <span className="rounded-full border border-ink/10 bg-white/50 px-3.5 py-1.5 text-[13px] text-ink/80">
+                  <span className="rounded-full border border-white/12 bg-white/6 px-3.5 py-1.5 text-[13px] text-white/78">
                     Silent quartz
                   </span>
                 </div>
-                <p className="mt-4 text-[13px] text-muted">
+                <p className="mt-4 text-[13px] text-white/45">
                   Moon-inspired wall clock · Economics project concept
                 </p>
               </div>
-              <p className="hero-rise hero-rise-d2 order-1 max-w-sm text-[17px] leading-[1.35] font-medium tracking-[-0.01em] text-ink sm:order-2 sm:text-right sm:text-[24px]">
+              <p className="hero-rise hero-rise-d2 order-1 max-w-sm text-[17px] leading-[1.35] font-medium tracking-[-0.01em] text-white/72 sm:order-2 sm:text-right sm:text-[24px]">
                 Most clocks tell time. Most decor does nothing. This one does
                 both — quietly.
               </p>
             </div>
 
-            <div className="relative z-10 mt-4 flex justify-center sm:-mt-10 lg:-mt-16">
-              <div data-parallax="0.07">
-                <div className="product-in">
+            <div className="relative z-10 mt-6 flex justify-center sm:-mt-8 lg:-mt-14">
+              <div data-parallax="0.07" className="relative">
+                {/* warm diffused glow behind the clock face */}
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute left-1/2 top-[48%] h-[78%] w-[78%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle_at_50%_45%,rgba(255,214,140,0.72)_0%,rgba(246,166,72,0.42)_28%,rgba(210,112,40,0.18)_52%,rgba(210,112,40,0)_74%)] blur-2xl"
+                />
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute left-1/2 top-[48%] h-[115%] w-[115%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle_at_50%_50%,rgba(255,196,120,0.18)_0%,rgba(255,170,90,0.08)_38%,rgba(0,0,0,0)_72%)] blur-3xl"
+                />
+                <div className="product-in relative">
                   <ClockProduct
                     bare
                     className="w-[min(88vw,400px)] sm:w-[min(56vw,520px)]"
@@ -146,13 +155,13 @@ export default function Home() {
             </div>
 
             {/* mobile: one spec line, one action — no badge soup, no bare link */}
-            <div className="hero-rise hero-rise-d3 mt-6 sm:hidden">
-              <p className="text-center text-[12.5px] text-muted">
+            <div className="hero-rise hero-rise-d3 mt-7 sm:hidden">
+              <p className="text-center text-[12.5px] text-white/55">
                 ₹1,299 · 30 cm across · silent quartz
               </p>
               <a
                 href="#details"
-                className="mt-4 flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-7 text-[15px] font-medium text-stone transition-colors active:bg-brass active:text-white"
+                className="mt-4 flex min-h-12 w-full items-center justify-center rounded-full bg-sage px-7 text-[15px] font-medium text-ink transition-colors active:bg-brass active:text-white"
               >
                 See the details
               </a>
