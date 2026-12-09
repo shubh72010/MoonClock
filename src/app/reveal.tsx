@@ -67,10 +67,24 @@ export function Reveal() {
     const queue = () => {
       if (!raf) raf = requestAnimationFrame(update);
     };
+    // Header tint: dark while hero sits under it.
+    const header = document.querySelector<HTMLElement>("[data-site-header]");
+    const hero = document.querySelector<HTMLElement>("[data-hero]");
+    const syncHeader = () => {
+      if (!header || !hero) return;
+      const r = hero.getBoundingClientRect();
+      header.classList.toggle("on-hero", r.bottom > 68);
+    };
+
     if (!reduced && (layers.length || progLayers.length)) {
       update();
       window.addEventListener("scroll", queue, { passive: true });
       window.addEventListener("resize", queue);
+    }
+    if (header && hero) {
+      syncHeader();
+      window.addEventListener("scroll", syncHeader, { passive: true });
+      window.addEventListener("resize", syncHeader);
     }
 
     return () => {
@@ -78,6 +92,8 @@ export function Reveal() {
       if (raf) cancelAnimationFrame(raf);
       window.removeEventListener("scroll", queue);
       window.removeEventListener("resize", queue);
+      window.removeEventListener("scroll", syncHeader);
+      window.removeEventListener("resize", syncHeader);
     };
   }, []);
 

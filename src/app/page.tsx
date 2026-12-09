@@ -60,11 +60,14 @@ export default function Home() {
       <Reveal />
 
       {/* Essentia-style bar: logo left, links centre, price pill right */}
-      <header className="sticky top-0 z-40 border-b border-ink/5 bg-stone/90 backdrop-blur-md">
+      <header
+        data-site-header
+        className="on-hero sticky top-0 z-40 border-b border-black bg-stone/90 backdrop-blur-md transition-[background-color,border-color] duration-300"
+      >
         <div className="relative mx-auto flex h-[60px] max-w-[1400px] items-center justify-between px-4 sm:h-[68px] sm:px-10">
           <a
             href="#top"
-            className="text-[19px] font-medium tracking-[-0.02em] text-ink"
+            className="brand-mark text-[19px] font-medium tracking-[-0.02em] text-ink transition-colors duration-300"
           >
             Moon Clock<span className="align-super text-[10px]">™</span>
           </a>
@@ -96,7 +99,15 @@ export default function Home() {
           </div>
 
         {/* Hero — Essentia layout: huge sans headline, floating product */}
-        <section className="relative overflow-clip bg-ink px-6 pt-8 pb-10 sm:px-10 sm:pt-16 sm:pb-14">
+        <section
+          data-hero
+          className="relative overflow-clip bg-[#000] px-6 pt-8 pb-10 sm:px-10 sm:pt-16 sm:pb-14"
+        >
+          {/* grain texture */}
+          <div
+            aria-hidden="true"
+            className="hero-grain pointer-events-none absolute inset-0 opacity-[0.22] mix-blend-soft-light"
+          />
 
           <div className="relative z-10 mx-auto max-w-[1400px]">
             <h1 className="max-w-5xl font-sans text-[clamp(34px,10vw,54px)] leading-[0.98] font-medium tracking-[-0.04em] text-stone sm:text-[clamp(54px,9.5vw,88px)] lg:text-[122px]">
@@ -148,7 +159,7 @@ export default function Home() {
                 <div className="product-in relative">
                   <ClockProduct
                     bare
-                    className="w-[min(88vw,400px)] sm:w-[min(56vw,520px)]"
+                    className="w-[min(76vw,340px)] sm:w-[min(46vw,460px)]"
                   />
                 </div>
               </div>
@@ -161,7 +172,7 @@ export default function Home() {
               </p>
               <a
                 href="#details"
-                className="mt-4 flex min-h-12 w-full items-center justify-center rounded-full bg-sage px-7 text-[15px] font-medium text-ink transition-colors active:bg-brass active:text-white"
+                className="mt-4 flex min-h-12 w-full items-center justify-center rounded-full bg-white px-7 text-[15px] font-medium text-black transition-colors active:bg-sage"
               >
                 See the details
               </a>

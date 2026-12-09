@@ -210,3 +210,27 @@ details .faq-body > div {
 details[open] .faq-body > div {
   transform: translateY(0);
 }
+
+/* Hero grain texture (dark hero only) */
+.hero-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+}
+
+/* Header: dark tint while hero is in view */
+[data-site-header].on-hero {
+  background-color: rgba(0, 0, 0, 0.78);
+  border-bottom-color: #000;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+[data-site-header].on-hero .brand-mark,
+[data-site-header].on-hero .brand-mark span {
+  color: #faf7f0;
+}
+[data-site-header].on-hero nav a {
+  color: rgba(250, 247, 240, 0.72);
+}
+[data-site-header].on-hero nav a:hover {
+  color: #faf7f0;
+}
