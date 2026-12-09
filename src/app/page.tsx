@@ -11,14 +11,16 @@ const specs = [
   { label: "Power", value: "1 × AA battery" },
 ];
 
-const valuePoints = [
+const valuePoints: { label: string; text: string; media?: "room" | "product" }[] = [
   {
     label: "Target market",
     text: "Design-conscious homeowners, gift buyers, and people furnishing bedrooms, studios, or living spaces who want decor that is also useful.",
+    media: "room",
   },
   {
     label: "Value proposition",
     text: "The Moon Clock combines two purchases into one: a wall clock and a decorative statement piece. It keeps accurate time while adding a moon-inspired design no ordinary clock offers.",
+    media: "product",
   },
   {
     label: "Cost & production",
@@ -58,8 +60,8 @@ export default function Home() {
       <Reveal />
 
       {/* Essentia-style bar: logo left, links centre, price pill right */}
-      <header className="sticky top-0 z-40 border-b border-ink/5 bg-stone/80 backdrop-blur-md">
-        <div className="relative mx-auto flex h-[68px] max-w-[1400px] items-center justify-between px-6 sm:px-10">
+      <header className="sticky top-0 z-40 border-b border-ink/5 bg-stone/90 backdrop-blur-md">
+        <div className="relative mx-auto flex h-[60px] max-w-[1400px] items-center justify-between px-4 sm:h-[68px] sm:px-10">
           <a
             href="#top"
             className="text-[19px] font-medium tracking-[-0.02em] text-ink"
@@ -67,7 +69,7 @@ export default function Home() {
             Moon Clock<span className="align-super text-[10px]">™</span>
           </a>
           <nav
-            className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-8 text-[15px] text-ink/80 md:flex"
+            className="flex items-center gap-3.5 text-[12px] text-ink/70 md:absolute md:left-1/2 md:-translate-x-1/2 md:gap-8 md:text-[15px] md:text-ink/80"
             aria-label="Primary"
           >
             <a className="transition-colors hover:text-ink" href="#story">Product</a>
@@ -82,7 +84,7 @@ export default function Home() {
         <div className="relative overflow-clip">
           <div
             aria-hidden="true"
-            className="watermark-in pointer-events-none absolute inset-0 z-0 overflow-clip select-none"
+            className="watermark-in pointer-events-none absolute inset-0 z-0 hidden overflow-clip select-none md:block"
           >
             <div className="sticky top-[calc(100vh-10vw)] sm:top-[calc(100vh-13vw)]">
               <div data-parallax="-0.05">
@@ -94,7 +96,7 @@ export default function Home() {
           </div>
 
         {/* Hero — Essentia layout: huge sans headline, floating product */}
-        <section className="relative overflow-hidden px-6 pt-6 sm:px-10 sm:pt-16">
+        <section className="relative px-6 pt-6 pb-6 sm:px-10 sm:pt-16 sm:pb-0">
 
           <div className="relative z-10 mx-auto max-w-[1400px]">
             <h1 className="max-w-5xl font-sans text-[clamp(34px,10vw,54px)] leading-[0.98] font-medium tracking-[-0.04em] text-ink sm:text-[clamp(54px,9.5vw,88px)] lg:text-[122px]">
@@ -113,7 +115,7 @@ export default function Home() {
             </h1>
 
             <div className="mt-6 flex flex-col gap-5 sm:mt-10 sm:flex-row sm:items-end sm:justify-between">
-              <div className="hero-rise hero-rise-d1 order-2 sm:order-1">
+              <div className="hero-rise hero-rise-d1 order-2 hidden sm:order-1 sm:block">
                 <div className="flex flex-wrap gap-2">
                   <span className="rounded-full border border-ink/10 bg-white/50 px-3.5 py-1.5 text-[13px] text-ink/80">
                     30 cm across
@@ -142,15 +144,38 @@ export default function Home() {
                 </div>
               </div>
             </div>
+
+            {/* mobile: one spec line, one action — no badge soup, no bare link */}
+            <div className="hero-rise hero-rise-d3 mt-6 sm:hidden">
+              <p className="text-center text-[12.5px] text-muted">
+                ₹1,299 · 30 cm across · silent quartz
+              </p>
+              <a
+                href="#details"
+                className="mt-4 flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-7 text-[15px] font-medium text-stone transition-colors active:bg-brass active:text-white"
+              >
+                See the details
+              </a>
+            </div>
           </div>
         </section>
 
         {/* Pinned-product story — Essentia 01–04: product stays, text scrolls */}
-        <section id="story" className="relative overflow-clip px-6 py-24 sm:px-10 sm:py-36">
+        <section id="story" className="relative overflow-clip px-6 py-16 sm:px-10 sm:py-36">
 
           <div className="relative z-10 mx-auto max-w-[1400px]">
+            {/* mobile: lead with the object instead of a wall of copy */}
+            <figure className="-mx-6 mb-10 sm:hidden" data-reveal>
+              <img
+                src="/clock-night.jpg"
+                alt="The Moon Clock glowing against a dark wall"
+                loading="lazy"
+                className="aspect-square w-full object-cover"
+              />
+            </figure>
+
             <h2
-              className="blur-in max-w-5xl text-[34px] leading-[1.08] font-medium tracking-[-0.03em] text-ink sm:text-[56px]"
+              className="blur-in max-w-5xl text-[30px] leading-[1.12] font-medium tracking-[-0.025em] text-ink sm:text-[56px] sm:leading-[1.08] sm:tracking-[-0.03em]"
               data-reveal
             >
               <span className="text-ink/45">
@@ -159,8 +184,8 @@ export default function Home() {
               No ticking. No clutter. Just the moon, keeping time.
             </h2>
 
-            <div className="mt-16 grid gap-14 lg:mt-24 lg:grid-cols-2 lg:gap-20">
-              <div className="flex justify-center lg:sticky lg:top-36 lg:self-start">
+            <div className="mt-10 grid gap-10 sm:mt-16 lg:mt-24 lg:grid-cols-2 lg:gap-20">
+              <div className="hidden justify-center lg:sticky lg:top-36 lg:flex lg:self-start">
                 <div data-progress data-drift-y="170">
                   <ClockProduct
                     bare
@@ -171,26 +196,26 @@ export default function Home() {
 
               <div>
                 <article
-                  className="flex flex-col justify-center py-6 lg:min-h-[58vh]"
+                  className="flex flex-col justify-center py-2 sm:py-6 lg:min-h-[58vh]"
                   data-reveal
                 >
-                  <p className="text-[12px] font-medium tracking-[0.22em] text-muted uppercase">
+                  <p className="text-[12px] font-medium tracking-[0.22em] text-muted uppercase max-sm:hidden">
                     How it works
                   </p>
                   <h3
-                    className="blur-in mt-5 text-[36px] leading-[1.02] font-medium tracking-[-0.03em] text-ink sm:text-[48px]"
+                    className="blur-in mt-5 text-[26px] leading-[1.1] font-medium tracking-[-0.02em] text-ink sm:text-[48px] sm:leading-[1.02] sm:tracking-[-0.03em]"
                     data-reveal
                   >
                     The moon,
                     <br />
                     on schedule.
                   </h3>
-                  <p className="mt-6 max-w-xl text-[17px] leading-[1.85] text-muted">
+                  <p className="mt-4 max-w-xl text-[15.5px] leading-[1.7] text-muted sm:mt-6 sm:text-[17px] sm:leading-[1.85]">
                     The moon is the design — a quiet moonlit face that makes
                     the Moon Clock feel alive, not static. The hands move in
                     small steps, once a second, and make no sound doing it.
                   </p>
-                  <p className="mt-4 max-w-xl text-[16px] leading-[1.85] text-muted">
+                  <p className="mt-3 max-w-xl text-[15.5px] leading-[1.7] text-muted sm:mt-4 sm:text-[16px] sm:leading-[1.85]">
                     Nothing loud, nothing disposable. Just a well-made object
                     that gives a room a point of interest.
                   </p>
@@ -199,19 +224,32 @@ export default function Home() {
                 {valuePoints.map((point, i) => (
                   <article
                     key={point.label}
-                    className="flex flex-col justify-center border-t border-ink/10 py-12 lg:min-h-[72vh]"
+                    className="flex flex-col justify-center border-t border-ink/10 py-8 sm:py-12 lg:min-h-[72vh]"
                     data-reveal
                   >
-                    <span className="w-fit rounded-md bg-sage px-2.5 py-1 text-[12px] font-medium text-ink">
+                    {point.media === "room" && (
+                      <img
+                        src="/Moonlit Modern Living Room.png"
+                        alt="A calm living room, the kind of room the clock is made for"
+                        loading="lazy"
+                        className="mb-6 aspect-[4/3] w-full rounded-[18px] object-cover lg:hidden"
+                      />
+                    )}
+                    {point.media === "product" && (
+                      <div className="mb-6 flex aspect-[4/3] w-full items-center justify-center rounded-[18px] bg-sage/70 lg:hidden">
+                        <ClockProduct bare className="w-[52%]" />
+                      </div>
+                    )}
+                    <span className="w-fit rounded-md bg-sage px-2.5 py-1 text-[12px] font-medium text-ink max-sm:hidden">
                       {String(i + 1).padStart(2, "0")}
                     </span>
                     <h3
-                      className="blur-in mt-5 text-[36px] leading-[1.02] font-medium tracking-[-0.03em] text-ink sm:text-[48px]"
+                      className="blur-in text-[26px] leading-[1.1] font-medium tracking-[-0.02em] text-ink sm:mt-5 sm:text-[48px] sm:leading-[1.02] sm:tracking-[-0.03em]"
                       data-reveal
                     >
                       {point.label}
                     </h3>
-                    <p className="mt-6 max-w-xl text-[17px] leading-[1.85] text-muted">
+                    <p className="mt-3 max-w-xl text-[15.5px] leading-[1.7] text-muted sm:mt-6 sm:text-[17px] sm:leading-[1.85]">
                       {point.text}
                     </p>
                   </article>
@@ -223,10 +261,10 @@ export default function Home() {
         </div>
 
         {/* Details — Essentia ingredient rows + parallax image */}
-        <section id="details" className="px-6 py-24 sm:px-10 sm:py-32">
-          <div className="mx-auto grid max-w-[1400px] gap-14 lg:grid-cols-2">
+        <section id="details" className="px-6 py-16 sm:px-10 sm:py-32">
+          <div className="mx-auto grid max-w-[1400px] gap-10 sm:gap-14 lg:grid-cols-2">
             <div
-              className="relative min-h-[420px] overflow-hidden rounded-[28px] bg-line sm:min-h-[600px]"
+              className="relative min-h-[320px] overflow-hidden rounded-[24px] bg-line sm:min-h-[600px] sm:rounded-[28px]"
               data-reveal
             >
               <img
@@ -243,29 +281,29 @@ export default function Home() {
 
             <div className="flex flex-col justify-center" data-reveal>
               <h2
-                className="blur-in text-[40px] leading-[1.02] font-medium tracking-[-0.03em] text-ink sm:text-[56px]"
+                className="blur-in text-[30px] leading-[1.12] font-medium tracking-[-0.025em] text-ink sm:text-[56px] sm:leading-[1.02] sm:tracking-[-0.03em]"
                 data-reveal
               >
                 Simple, considered.
               </h2>
-              <p className="mt-7 max-w-md text-[16px] leading-[1.9] text-muted">
+              <p className="mt-5 max-w-md text-[15.5px] leading-[1.7] text-muted sm:mt-7 sm:text-[16px] sm:leading-[1.9]">
                 Most wall clocks are purely functional. Most wall decor is
                 purely visual. The Moon Clock sits in between — it tells the
                 time with a silent quartz movement and moon-inspired decor.
               </p>
-              <p className="mt-4 max-w-md text-[16px] leading-[1.9] text-muted">
+              <p className="mt-3 max-w-md text-[15.5px] leading-[1.7] text-muted sm:mt-4 sm:text-[16px] sm:leading-[1.9]">
                 The size is deliberate: large enough to read across a room,
                 slim enough to sit cleanly on a wall. Every material is
                 visible and chosen to age well.
               </p>
-              <dl className="mt-10">
+              <dl className="mt-7 sm:mt-10">
                 {specs.map((spec) => (
                   <div
                     key={spec.label}
-                    className="flex items-baseline justify-between gap-4 border-b border-ink/10 py-5 text-[16px]"
+                    className="flex items-baseline justify-between gap-4 border-b border-ink/10 py-4 text-[15px] sm:py-5 sm:text-[16px]"
                   >
                     <dt className="font-medium text-ink">{spec.label}</dt>
-                    <dd className="text-ink/55">{spec.value}</dd>
+                    <dd className="text-muted">{spec.value}</dd>
                   </div>
                 ))}
               </dl>
@@ -286,7 +324,7 @@ export default function Home() {
             <div className="absolute inset-0 bg-ink/35" />
             <div className="relative flex h-full flex-col items-center justify-center px-6 text-center">
               <p
-                className="blur-in max-w-3xl text-[36px] leading-[1.05] font-medium tracking-[-0.03em] text-white sm:text-[56px]"
+                className="blur-in max-w-3xl text-[28px] leading-[1.12] font-medium tracking-[-0.025em] text-white sm:text-[56px] sm:leading-[1.05] sm:tracking-[-0.03em]"
                 data-reveal
               >
                 Most decor does nothing.{" "}
@@ -294,7 +332,7 @@ export default function Home() {
                   This one tells time.
                 </span>
               </p>
-              <p className="mt-5 max-w-xl text-[16px] leading-[1.8] text-white/80">
+              <p className="mt-4 max-w-xl text-[15px] leading-[1.7] text-white/80 sm:mt-5 sm:text-[16px] sm:leading-[1.8]">
                 Moon-inspired design and a silent quartz movement, in one
                 quiet object for calm rooms.
               </p>
@@ -303,15 +341,15 @@ export default function Home() {
         </section>
 
         {/* Value — versus + package steps */}
-        <section id="value" className="px-6 py-24 sm:px-10 sm:py-32">
+        <section id="value" className="px-6 py-16 sm:px-10 sm:py-32">
           <div className="mx-auto max-w-[1400px]">
-            <div className="grid gap-10 lg:grid-cols-[0.42fr_0.58fr] lg:gap-16" data-reveal>
+            <div className="grid gap-8 sm:gap-10 lg:grid-cols-[0.42fr_0.58fr] lg:gap-16" data-reveal>
               <div>
-                <p className="text-[12px] font-medium tracking-[0.22em] text-muted uppercase">
+                <p className="text-[12px] font-medium tracking-[0.22em] text-muted uppercase max-sm:hidden">
                   Value
                 </p>
                 <h2
-                  className="blur-in mt-5 text-[40px] leading-[1.02] font-medium tracking-[-0.03em] text-ink sm:text-[56px]"
+                  className="blur-in text-[30px] leading-[1.12] font-medium tracking-[-0.025em] text-ink sm:mt-5 sm:text-[56px] sm:leading-[1.02] sm:tracking-[-0.03em]"
                   data-reveal
                 >
                   Priced with
@@ -319,7 +357,7 @@ export default function Home() {
                   purpose.
                 </h2>
               </div>
-              <p className="max-w-2xl text-[17px] leading-[1.9] text-muted lg:pt-12">
+              <p className="max-w-2xl text-[15.5px] leading-[1.7] text-muted sm:text-[17px] sm:leading-[1.9] lg:pt-12">
                 The Moon Clock is sold at <span className="text-ink">₹1,299</span> — a
                 price that balances quality and affordability. It’s a
                 sellable, eco-friendly home decor product that gives buyers
@@ -328,17 +366,17 @@ export default function Home() {
               </p>
             </div>
 
-            <div className="mt-14 grid gap-4 sm:grid-cols-2" data-reveal>
+            <div className="mt-8 grid gap-4 sm:mt-14 sm:grid-cols-2" data-reveal>
               <div
                 data-progress
                 data-drift-x="70"
                 data-drift-y="-28"
-                className="rounded-[28px] border border-ink/5 bg-white/60 p-8 sm:p-10"
+                className="rounded-[16px] border border-ink/10 bg-white/60 p-6 sm:rounded-[28px] sm:border-ink/5 sm:p-10"
               >
-                <p className="text-[12px] font-medium tracking-[0.18em] text-muted uppercase">
+                <p className="text-[11px] font-medium tracking-[0.18em] text-muted uppercase sm:text-[12px]">
                   An ordinary wall clock
                 </p>
-                <ul className="mt-5 space-y-3 text-[15px] leading-[1.7] text-muted">
+                <ul className="mt-4 space-y-2.5 text-[14.5px] leading-[1.6] text-muted sm:mt-5 sm:space-y-3 sm:text-[15px] sm:leading-[1.7]">
                   <li>Tells the time</li>
                   <li>Usually plain or purely functional</li>
                   <li>One purpose</li>
@@ -349,12 +387,12 @@ export default function Home() {
                 data-progress
                 data-drift-x="-70"
                 data-drift-y="28"
-                className="rounded-[28px] bg-ink p-8 text-white sm:p-10"
+                className="rounded-[16px] bg-ink p-6 text-white sm:rounded-[28px] sm:p-10"
               >
-                <p className="text-[12px] font-medium tracking-[0.18em] text-sage uppercase">
+                <p className="text-[11px] font-medium tracking-[0.18em] text-sage uppercase sm:text-[12px]">
                   Moon Clock
                 </p>
-                <ul className="mt-5 space-y-3 text-[15px] leading-[1.7] text-white/85">
+                <ul className="mt-4 space-y-2.5 text-[14.5px] leading-[1.6] text-white/85 sm:mt-5 sm:space-y-3 sm:text-[15px] sm:leading-[1.7]">
                   <li>Tells the time with silent quartz movement</li>
                   <li>Moon-inspired design</li>
                   <li>Works as decor and a timepiece</li>
@@ -364,43 +402,43 @@ export default function Home() {
             </div>
 
             {/* Essentia routine pattern: sticky heading left, cards stack right */}
-            <div className="mt-24 grid gap-10 lg:grid-cols-[0.42fr_0.58fr] lg:gap-16">
+            <div className="mt-14 grid gap-8 sm:mt-24 sm:gap-10 lg:grid-cols-[0.42fr_0.58fr] lg:gap-16">
               <div className="lg:sticky lg:top-32 lg:self-start" data-reveal>
-                <p className="text-[12px] font-medium tracking-[0.22em] text-muted uppercase">
+                <p className="text-[12px] font-medium tracking-[0.22em] text-muted uppercase max-sm:hidden">
                   Planned package
                 </p>
                 <h2
-                  className="blur-in mt-5 text-[40px] leading-[1.02] font-medium tracking-[-0.03em] text-ink sm:text-[56px]"
+                  className="blur-in text-[30px] leading-[1.12] font-medium tracking-[-0.025em] text-ink sm:mt-5 sm:text-[56px] sm:leading-[1.02] sm:tracking-[-0.03em]"
                   data-reveal
                 >
                   In the package.
                 </h2>
-                <p className="mt-5 max-w-md text-[16px] leading-[1.85] text-muted">
+                <p className="mt-4 max-w-md text-[15.5px] leading-[1.7] text-muted sm:mt-5 sm:text-[16px] sm:leading-[1.85]">
                   Everything listed here is what the planned package includes
                   — one box, ready to hang.
                 </p>
               </div>
-              <div className="space-y-4">
+              <div className="space-y-0 sm:space-y-4">
                 {packageItems.map((item, i) => (
                   <article
                     key={item.title}
-                    className="sticky top-28 flex items-start justify-between gap-6 rounded-[28px] bg-sage p-7 shadow-[0_18px_40px_rgba(26,26,24,0.12)] sm:p-9"
+                    className="flex items-start justify-between gap-6 border-t border-ink/10 py-6 sm:rounded-[28px] sm:border-0 sm:bg-sage sm:p-9 sm:shadow-[0_18px_40px_rgba(26,26,24,0.12)]"
                     data-reveal
                   >
                     <div>
-                      <span className="w-fit rounded-md bg-white/60 px-2.5 py-1 text-[12px] font-medium text-ink">
+                      <span className="w-fit rounded-md bg-white/60 px-2.5 py-1 text-[12px] font-medium text-ink max-sm:hidden">
                         Step {String(i + 1).padStart(2, "0")}
                       </span>
-                      <h3 className="mt-5 text-[24px] leading-[1.15] font-medium tracking-[-0.02em] text-ink">
+                      <h3 className="text-[19px] leading-[1.2] font-medium tracking-[-0.015em] text-ink sm:mt-5 sm:text-[24px] sm:leading-[1.15] sm:tracking-[-0.02em]">
                         {item.title}
                       </h3>
-                      <p className="mt-2.5 text-[15px] leading-[1.7] text-ink/70">
+                      <p className="mt-1.5 text-[14.5px] leading-[1.6] text-muted sm:mt-2.5 sm:text-[15px] sm:leading-[1.7] sm:text-ink/70">
                         {item.text}
                       </p>
                     </div>
                     <span
                       aria-hidden="true"
-                      className="font-serif text-[52px] leading-none text-ink/15"
+                      className="hidden font-serif text-[52px] leading-none text-ink/15 sm:block"
                     >
                       {i + 1}
                     </span>
@@ -412,36 +450,36 @@ export default function Home() {
         </section>
 
         {/* Price — Essentia sage order panel */}
-        <section id="price" className="px-6 pb-24 sm:px-10 sm:pb-32">
+        <section id="price" className="px-6 pb-16 sm:px-10 sm:pb-32">
           <div data-progress data-drift-y="-36" data-scale-to="1.015">
           <div
-            className="mx-auto grid max-w-[1400px] items-end gap-10 rounded-[32px] bg-sage px-7 py-14 sm:px-12 sm:py-20 lg:grid-cols-[1fr_auto]"
+            className="mx-auto grid max-w-[1400px] items-end gap-8 rounded-[24px] bg-sage px-6 py-10 sm:gap-10 sm:rounded-[32px] sm:px-12 sm:py-20 lg:grid-cols-[1fr_auto]"
             data-reveal
           >
             <div>
-              <p className="text-[12px] font-medium tracking-[0.22em] text-ink/60 uppercase">
+              <p className="text-[12px] font-medium tracking-[0.22em] text-ink/60 uppercase max-sm:hidden">
                 Planned price
               </p>
               <p
                 data-progress
                 data-drift-x="56"
-                className="mt-4 text-[64px] leading-none font-medium tracking-[-0.04em] text-ink sm:text-[96px]"
+                className="text-[56px] leading-none font-medium tracking-[-0.035em] text-ink sm:mt-4 sm:text-[96px] sm:tracking-[-0.04em]"
               >
                 <CountUp value={1299} prefix="₹" />
               </p>
-              <p className="mt-5 max-w-md text-[15px] leading-[1.8] text-ink/70">
+              <p className="mt-4 max-w-md text-[15px] leading-[1.7] text-ink/70 sm:mt-5 sm:text-[15px] sm:leading-[1.8]">
                 Priced to cover materials and hand assembly while staying
                 affordable.
               </p>
-              <div className="mt-7 flex flex-wrap gap-2 text-[13px] text-ink/80">
-                <span className="rounded-full bg-white/50 px-3.5 py-1.5">
+              <div className="mt-5 flex flex-wrap gap-x-5 gap-y-1 text-[13px] text-ink/75 sm:mt-7 sm:gap-2 sm:text-ink/80">
+                <span className="sm:rounded-full sm:bg-white/50 sm:px-3.5 sm:py-1.5">
                   Cost to make · ₹950
                 </span>
-                <span className="rounded-full bg-white/50 px-3.5 py-1.5">
+                <span className="sm:rounded-full sm:bg-white/50 sm:px-3.5 sm:py-1.5">
                   Margin · ≈ ₹350
                 </span>
               </div>
-              <p className="mt-6 text-[13px] text-ink/55">
+              <p className="mt-5 text-[13px] text-ink/70 sm:mt-6 sm:text-ink/55">
                 Concept product — planned price, not a live store.
               </p>
             </div>
@@ -450,7 +488,7 @@ export default function Home() {
               data-progress
               data-drift-x="-56"
               data-drift-y="16"
-              className="w-fit rounded-full bg-ink px-7 py-3.5 text-[15px] font-medium text-stone transition-colors hover:bg-brass hover:text-white"
+              className="w-full rounded-full bg-ink px-7 py-4 text-center text-[15px] font-medium text-stone transition-colors hover:bg-brass hover:text-white sm:w-fit sm:py-3.5"
             >
               Read the details ↓
             </a>
@@ -459,7 +497,7 @@ export default function Home() {
 
           {/* Essentia trust row, honest analogue */}
           <div
-            className="mx-auto mt-8 flex max-w-[1400px] flex-wrap justify-center gap-x-8 gap-y-3 text-[13px] text-muted"
+            className="mx-auto mt-7 flex max-w-[1400px] flex-col items-start gap-y-2 text-[13px] text-muted sm:mt-8 sm:flex-row sm:flex-wrap sm:items-center sm:justify-center sm:gap-x-8 sm:gap-y-3"
             data-reveal
           >
             {[
@@ -468,7 +506,7 @@ export default function Home() {
               "Replaceable AA battery",
               "Silent quartz movement",
             ].map((item) => (
-              <span key={item} className="flex items-center gap-2">
+              <span key={item} className="flex items-center gap-1.5 sm:gap-2">
                 <svg
                   aria-hidden="true"
                   width="14"
@@ -490,14 +528,14 @@ export default function Home() {
         </section>
 
         {/* FAQ */}
-        <section id="faq" className="px-6 pb-24 sm:px-10 sm:pb-32">
-          <div className="mx-auto grid max-w-[1400px] gap-12 lg:grid-cols-[0.42fr_0.58fr] lg:gap-16">
+        <section id="faq" className="px-6 pb-16 sm:px-10 sm:pb-32">
+          <div className="mx-auto grid max-w-[1400px] gap-8 sm:gap-12 lg:grid-cols-[0.42fr_0.58fr] lg:gap-16">
             <div data-reveal>
-              <p className="text-[12px] font-medium tracking-[0.22em] text-muted uppercase">
+              <p className="text-[12px] font-medium tracking-[0.22em] text-muted uppercase max-sm:hidden">
                 Questions
               </p>
               <h2
-                className="blur-in mt-5 text-[40px] leading-[1.02] font-medium tracking-[-0.03em] text-ink sm:text-[56px]"
+                className="blur-in text-[30px] leading-[1.12] font-medium tracking-[-0.025em] text-ink sm:mt-5 sm:text-[56px] sm:leading-[1.02] sm:tracking-[-0.03em]"
                 data-reveal
               >
                 The practical
@@ -512,7 +550,7 @@ export default function Home() {
         </section>
         {/* Closing parallax band — the concentrated near-end moment */}
         <section className="relative overflow-clip">
-          <div className="relative flex h-[72vh] min-h-[460px] items-center justify-center overflow-hidden">
+          <div className="relative flex h-[62vh] min-h-[400px] items-center justify-center overflow-hidden">
             <img
               src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=1800&q=80&auto=format&fit=crop&cs=srgb"
               alt="Starry night sky"
@@ -526,7 +564,7 @@ export default function Home() {
                 Moon Clock™
               </p>
               <h2
-                className="blur-in mt-5 text-[40px] leading-[1.02] font-medium tracking-[-0.03em] text-white sm:text-[64px]"
+                className="blur-in mt-4 text-[32px] leading-[1.08] font-medium tracking-[-0.025em] text-white sm:mt-5 sm:text-[64px] sm:leading-[1.02] sm:tracking-[-0.03em]"
                 data-reveal
               >
                 Calm rooms,
@@ -537,7 +575,7 @@ export default function Home() {
               </h2>
               <a
                 href="#price"
-                className="mt-8 inline-block rounded-full bg-sage px-7 py-3.5 text-[15px] font-medium text-ink transition-colors hover:bg-brass hover:text-white"
+                className="mt-7 inline-flex min-h-11 items-center rounded-full bg-sage px-7 py-3.5 text-[15px] font-medium text-ink transition-colors hover:bg-brass hover:text-white sm:mt-8"
               >
                 See the price ↑
               </a>
@@ -557,7 +595,7 @@ export default function Home() {
             </p>
           </div>
           <nav
-            className="flex flex-wrap items-center gap-6 text-[14px] text-muted"
+            className="mt-1 flex flex-wrap items-center gap-x-6 gap-y-3 text-[14px] text-muted sm:mt-0"
             aria-label="Footer"
           >
             <a className="transition-colors hover:text-ink" href="#story">Product</a>
@@ -573,13 +611,13 @@ export default function Home() {
           </nav>
         </div>
 
-        <div aria-hidden="true" data-progress data-drift-x="150" className="select-none">
+        <div aria-hidden="true" data-progress data-drift-x="150" className="hidden select-none md:block">
           <p className="mt-10 translate-y-[22%] text-center text-[19vw] leading-[0.8] font-bold tracking-[-0.05em] whitespace-nowrap text-ink/[0.08]">
             moonlight
           </p>
         </div>
 
-        <div className="relative mx-auto flex max-w-[1400px] flex-col gap-2 border-t border-ink/10 py-6 text-[12px] text-muted sm:flex-row sm:items-center sm:justify-between">
+        <div className="relative mx-auto flex max-w-[1400px] flex-col gap-2 border-t border-ink/10 pt-7 pb-6 text-[12px] text-muted sm:flex-row sm:items-center sm:justify-between sm:py-6">
           <p>Economics project product concept</p>
           <p>Silent quartz · 30 cm · Hand-assembled (planned)</p>
         </div>

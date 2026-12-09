@@ -30,7 +30,7 @@ export function ClockProduct({
           src="/clock.png"
           alt="The Moon Clock — a round, moon-faced wall clock"
           draggable={false}
-          className="floaty w-full drop-shadow-[0_36px_28px_rgba(26,26,24,0.28)]"
+          className="floaty w-full drop-shadow-[0_26px_34px_rgba(26,26,24,0.16)]"
         />
       ) : (
         <MoonClock showCaption={!bare} className="max-w-full" />

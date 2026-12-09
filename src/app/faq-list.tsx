@@ -12,10 +12,10 @@ export function FaqList({ items }: { items: Faq[] }) {
       {items.map((faq, i) => {
         const isOpen = open === i;
         return (
-          <div key={faq.q} className="py-6">
+          <div key={faq.q} className="py-5 sm:py-6">
             <button
               type="button"
-              className="flex w-full cursor-pointer list-none items-center justify-between gap-6 text-left text-[17px] leading-[1.5] text-ink"
+              className="flex w-full cursor-pointer list-none items-start justify-between gap-5 text-left text-[16px] leading-[1.45] text-ink sm:items-center sm:gap-6 sm:text-[17px] sm:leading-[1.5]"
               aria-expanded={isOpen}
               aria-controls={`faq-${i}`}
               onClick={() => setOpen(isOpen ? null : i)}
@@ -36,7 +36,7 @@ export function FaqList({ items }: { items: Faq[] }) {
               style={{ gridTemplateRows: isOpen ? "1fr" : "0fr", opacity: isOpen ? 1 : 0 }}
             >
               <div className="overflow-hidden">
-                <p className="mt-4 max-w-2xl pr-8 text-[15px] leading-[1.85] text-muted">
+                <p className="mt-3 max-w-2xl pr-6 text-[14.5px] leading-[1.7] text-muted sm:mt-4 sm:pr-8 sm:text-[15px] sm:leading-[1.85]">
                   {faq.a}
                 </p>
               </div>
