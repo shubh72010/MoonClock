@@ -680,8 +680,8 @@ export default function Home() {
         </div>
 
         {/* giant solid wordmark cropped off the bottom edge (Baseten pattern) */}
-        <div aria-hidden="true" className="relative mt-2 select-none">
-          <p className="translate-y-[12%] text-center text-[20vw] leading-[0.8] font-bold tracking-[-0.05em] whitespace-nowrap text-stone sm:text-[18vw]">
+        <div aria-hidden="true" className="relative mt-6 pb-5 select-none sm:mt-8">
+          <p className="text-center text-[16vw] leading-[0.95] font-bold tracking-[-0.05em] whitespace-nowrap text-stone sm:text-[18vw]">
             moonlight
           </p>
         </div>
