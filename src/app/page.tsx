@@ -101,7 +101,7 @@ export default function Home() {
         {/* Hero — Essentia layout: huge sans headline, floating product */}
         <section
           data-hero
-          className="relative flex min-h-svh flex-col justify-center overflow-clip bg-[#000] px-6 pt-[92px] pb-12 sm:block sm:min-h-0 sm:px-10 sm:pt-[132px] sm:pb-14"
+          className="relative flex min-h-[calc(100svh-48px)] flex-col justify-center bg-[#000] px-6 pt-[92px] pb-12 sm:block sm:min-h-0 sm:px-10 sm:pt-[132px] sm:pb-14"
         >
           {/* grain texture + vignette */}
           <div
@@ -182,14 +182,16 @@ export default function Home() {
               <p className="mt-2.5 text-[12.5px] text-white/50">
                 30 cm across · silent quartz
               </p>
-              <a
-                href="#details"
-                className="mt-6 flex min-h-12 w-full items-center justify-center rounded-full bg-white px-7 text-[15px] font-medium text-black transition-colors active:bg-sage"
-              >
-                See the details
-              </a>
             </div>
           </div>
+
+          {/* sits on top of the divider band below the hero (mobile) */}
+          <a
+            href="#details"
+            className="absolute inset-x-6 bottom-0 z-20 flex min-h-12 translate-y-1/2 items-center justify-center rounded-full bg-white px-7 text-[15px] font-medium text-black shadow-[0_18px_40px_rgba(0,0,0,0.45)] transition-colors active:bg-sage sm:hidden"
+          >
+            See the details
+          </a>
         </section>
 
         {/* pure-black separator so the next section never bleeds into the hero (mobile) */}
@@ -619,42 +621,46 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="overflow-hidden px-6 sm:px-10">
-        <div className="mx-auto flex max-w-[1400px] flex-col items-start justify-between gap-6 border-t border-ink/10 pt-10 sm:flex-row sm:items-end">
-          <div>
-            <p className="text-[26px] font-medium tracking-[-0.02em] text-ink">
-              Moon Clock<span className="align-super text-[10px]">™</span>
-            </p>
-            <p className="mt-2 text-[15px] text-muted">
-              A moon clock for calm interiors.
-            </p>
-          </div>
+      <footer className="relative overflow-hidden bg-ink px-6 text-stone sm:px-10">
+        {/* grain texture, matches the hero */}
+        <div
+          aria-hidden="true"
+          className="hero-grain pointer-events-none absolute inset-0 opacity-[0.3] mix-blend-overlay"
+        />
+        <div className="relative mx-auto flex max-w-[1400px] flex-col items-center gap-5 border-t border-white/10 pt-12 text-center sm:pt-16">
+          <p className="text-[13px] font-medium tracking-[0.32em] text-stone uppercase">
+            Moon Clock<span className="align-super text-[8px]">™</span>
+          </p>
+          <p className="max-w-xs text-[15px] leading-[1.6] text-white/55">
+            A moon clock for calm interiors.
+          </p>
           <nav
-            className="mt-1 flex flex-wrap items-center gap-x-6 gap-y-3 text-[14px] text-muted sm:mt-0"
+            className="mt-2 flex flex-wrap items-center justify-center gap-x-7 gap-y-3 text-[14px] text-white/65"
             aria-label="Footer"
           >
-            <a className="transition-colors hover:text-ink" href="#story">Product</a>
-            <a className="transition-colors hover:text-ink" href="#details">Details</a>
-            <a className="transition-colors hover:text-ink" href="#value">Value</a>
-            <a className="transition-colors hover:text-ink" href="#faq">FAQ</a>
+            <a className="transition-colors hover:text-white" href="#story">Product</a>
+            <a className="transition-colors hover:text-white" href="#details">Details</a>
+            <a className="transition-colors hover:text-white" href="#value">Value</a>
+            <a className="transition-colors hover:text-white" href="#faq">FAQ</a>
             <a
               href="/team"
-              className="w-full underline transition-colors hover:text-ink sm:w-auto"
+              className="underline transition-colors hover:text-white"
             >
               By the team →
             </a>
           </nav>
         </div>
 
-        <div aria-hidden="true" data-progress data-drift-x="60" className="mt-8 select-none sm:mt-10">
-          <p className="text-center text-[13.5vw] leading-[0.85] font-bold tracking-[-0.05em] whitespace-nowrap text-ink/[0.08] sm:translate-y-[22%] sm:text-[19vw] sm:leading-[0.8]">
-            moonlight
-          </p>
-        </div>
-
-        <div className="relative mx-auto flex max-w-[1400px] flex-col gap-2 border-t border-ink/10 pt-7 pb-8 text-[12px] text-muted sm:flex-row sm:items-center sm:justify-between sm:py-6">
+        <div className="relative mx-auto mt-10 flex max-w-[1400px] flex-col items-center gap-2 border-t border-white/10 pt-6 text-center text-[12px] text-white/45 sm:flex-row sm:justify-between sm:text-left">
           <p>Economics project product concept</p>
           <p>Silent quartz · 30 cm · Hand-assembled (planned)</p>
+        </div>
+
+        {/* giant cropped wordmark, Framer-footer style */}
+        <div aria-hidden="true" data-progress data-drift-x="60" className="relative mt-6 select-none sm:mt-8">
+          <p className="translate-y-[30%] text-center text-[17vw] leading-[0.78] font-bold tracking-[-0.05em] whitespace-nowrap text-white/[0.09] sm:text-[19vw]">
+            moonlight
+          </p>
         </div>
       </footer>
     </div>
