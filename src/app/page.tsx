@@ -101,7 +101,7 @@ export default function Home() {
         {/* Hero — Essentia layout: huge sans headline, floating product */}
         <section
           data-hero
-          className="relative overflow-clip bg-[#000] px-6 pt-[92px] pb-10 sm:px-10 sm:pt-[132px] sm:pb-14"
+          className="relative flex min-h-svh flex-col justify-center overflow-clip bg-[#000] px-6 pt-[92px] pb-12 sm:block sm:min-h-0 sm:px-10 sm:pt-[132px] sm:pb-14"
         >
           {/* grain texture + vignette */}
           <div
@@ -191,6 +191,9 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        {/* pure-black separator so the next section never bleeds into the hero (mobile) */}
+        <div aria-hidden="true" className="h-12 bg-black sm:hidden" />
 
         {/* Pinned-product story — Essentia 01–04: product stays, text scrolls */}
         <section id="story" className="relative overflow-clip px-6 pt-0 pb-16 sm:px-10 sm:py-36">
