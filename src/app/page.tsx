@@ -67,9 +67,9 @@ export default function Home() {
         <div className="relative mx-auto flex h-[60px] max-w-[1400px] items-center justify-between px-4 sm:h-[68px] sm:px-10">
           <a
             href="#top"
-            className="brand-mark text-[19px] font-medium tracking-[-0.02em] text-ink transition-colors duration-300"
+            className="brand-mark text-[12px] font-medium tracking-[0.32em] text-ink uppercase transition-colors duration-300 sm:text-[19px] sm:tracking-[-0.02em] sm:normal-case"
           >
-            Moon Clock<span className="align-super text-[10px]">™</span>
+            Moon Clock<span className="align-super text-[8px] sm:text-[10px]">™</span>
           </a>
           <nav
             className="flex items-center gap-3.5 text-[12px] text-ink/70 md:absolute md:left-1/2 md:-translate-x-1/2 md:gap-8 md:text-[15px] md:text-ink/80"
@@ -103,14 +103,18 @@ export default function Home() {
           data-hero
           className="relative overflow-clip bg-[#000] px-6 pt-8 pb-10 sm:px-10 sm:pt-16 sm:pb-14"
         >
-          {/* grain texture */}
+          {/* grain texture + vignette */}
           <div
             aria-hidden="true"
-            className="hero-grain pointer-events-none absolute inset-0 opacity-[0.22] mix-blend-soft-light"
+            className="hero-grain pointer-events-none absolute inset-0 opacity-[0.34] mix-blend-overlay"
+          />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_52%,rgba(0,0,0,0.6)_100%)]"
           />
 
-          <div className="relative z-10 mx-auto max-w-[1400px]">
-            <h1 className="max-w-5xl font-sans text-[clamp(34px,10vw,54px)] leading-[0.98] font-medium tracking-[-0.04em] text-stone sm:text-[clamp(54px,9.5vw,88px)] lg:text-[122px]">
+          <div className="relative z-10 mx-auto flex max-w-[1400px] flex-col sm:block">
+            <h1 className="relative z-10 order-2 -mt-24 max-w-5xl font-serif text-[clamp(38px,11vw,54px)] leading-[1.02] font-normal text-stone sm:order-none sm:mt-0 sm:font-sans sm:text-[clamp(54px,9.5vw,88px)] sm:leading-[0.98] sm:font-medium sm:tracking-[-0.04em] lg:text-[122px]">
               <span className="word-in">A</span>{" "}
               <span className="word-in" style={{ "--d": "0.07s" } as CSSProperties}>clock</span>{" "}
               <span className="word-in" style={{ "--d": "0.14s" } as CSSProperties}>that</span>
@@ -125,7 +129,7 @@ export default function Home() {
               </em>
             </h1>
 
-            <div className="mt-6 flex flex-col gap-5 sm:mt-10 sm:flex-row sm:items-end sm:justify-between">
+            <div className="order-3 mt-9 flex flex-col gap-5 sm:order-none sm:mt-10 sm:flex-row sm:items-end sm:justify-between">
               <div className="hero-rise hero-rise-d1 order-2 hidden sm:order-1 sm:block">
                 <div className="flex flex-wrap gap-2">
                   <span className="rounded-full border border-white/12 bg-white/6 px-3.5 py-1.5 text-[13px] text-white/78">
@@ -145,7 +149,7 @@ export default function Home() {
               </p>
             </div>
 
-            <div className="relative z-10 mt-6 flex justify-center sm:-mt-8 lg:-mt-14">
+            <div className="relative z-10 order-1 mt-2 flex justify-center sm:order-none sm:-mt-8 lg:-mt-14">
               <div data-parallax="0.07" className="relative">
                 {/* warm diffused glow behind the clock face */}
                 <div
@@ -156,23 +160,31 @@ export default function Home() {
                   aria-hidden="true"
                   className="pointer-events-none absolute left-1/2 top-[48%] h-[115%] w-[115%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle_at_50%_50%,rgba(255,196,120,0.18)_0%,rgba(255,170,90,0.08)_38%,rgba(0,0,0,0)_72%)] blur-3xl"
                 />
+                {/* darken lower clock so the overlaid headline stays readable (mobile) */}
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-x-[-6%] bottom-[-3%] z-[1] h-[58%] bg-gradient-to-t from-black via-black/75 to-transparent sm:hidden"
+                />
                 <div className="product-in relative">
                   <ClockProduct
                     bare
-                    className="w-[min(76vw,340px)] sm:w-[min(46vw,460px)]"
+                    className="w-[min(84vw,360px)] sm:w-[min(46vw,460px)]"
                   />
                 </div>
               </div>
             </div>
 
-            {/* mobile: one spec line, one action — no badge soup, no bare link */}
-            <div className="hero-rise hero-rise-d3 mt-7 sm:hidden">
-              <p className="text-center text-[12.5px] text-white/55">
-                ₹1,299 · 30 cm across · silent quartz
+            {/* mobile: price + one action, stacked left like the reference */}
+            <div className="hero-rise hero-rise-d3 order-4 mt-8 sm:hidden">
+              <p className="font-serif text-[36px] leading-none text-stone">
+                ₹1,299
+              </p>
+              <p className="mt-2.5 text-[12.5px] text-white/50">
+                30 cm across · silent quartz
               </p>
               <a
                 href="#details"
-                className="mt-4 flex min-h-12 w-full items-center justify-center rounded-full bg-white px-7 text-[15px] font-medium text-black transition-colors active:bg-sage"
+                className="mt-6 flex min-h-12 w-full items-center justify-center rounded-full bg-white px-7 text-[15px] font-medium text-black transition-colors active:bg-sage"
               >
                 See the details
               </a>
@@ -181,7 +193,7 @@ export default function Home() {
         </section>
 
         {/* Pinned-product story — Essentia 01–04: product stays, text scrolls */}
-        <section id="story" className="relative overflow-clip px-6 py-16 sm:px-10 sm:py-36">
+        <section id="story" className="relative overflow-clip px-6 pt-0 pb-16 sm:px-10 sm:py-36">
 
           <div className="relative z-10 mx-auto max-w-[1400px]">
             {/* mobile: lead with the object instead of a wall of copy */}
