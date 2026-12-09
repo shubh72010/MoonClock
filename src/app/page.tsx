@@ -639,7 +639,7 @@ export default function Home() {
               Moon Clock<span className="align-super text-[8px]">™</span>
             </p>
             <nav
-              className="flex flex-wrap gap-x-6 gap-y-2.5 text-[13px] text-white/60 sm:flex-col sm:items-end sm:gap-y-3"
+              className="flex flex-wrap gap-x-6 gap-y-2.5 text-[13px] text-white/60 sm:flex-row sm:items-center"
               aria-label="Footer"
             >
               <a className="transition-colors hover:text-white" href="#story">Product</a>
@@ -656,7 +656,7 @@ export default function Home() {
           </div>
 
           {/* the statement */}
-          <p className="mt-14 text-[36px] leading-[1.04] font-medium tracking-[-0.025em] text-stone sm:mt-20 sm:text-[64px]">
+          <p className="mt-10 text-[36px] leading-[1.04] font-medium tracking-[-0.025em] text-stone sm:mt-14 sm:text-[64px]">
             The{" "}
             <em className="font-serif font-normal text-sage italic">moon</em>,
             <br />
@@ -681,7 +681,7 @@ export default function Home() {
 
         {/* giant solid wordmark cropped off the bottom edge (Baseten pattern) */}
         <div aria-hidden="true" className="relative mt-2 select-none">
-          <p className="translate-y-[24%] text-center text-[20vw] leading-[0.75] font-bold tracking-[-0.05em] whitespace-nowrap text-stone sm:text-[19vw]">
+          <p className="translate-y-[12%] text-center text-[20vw] leading-[0.8] font-bold tracking-[-0.05em] whitespace-nowrap text-stone sm:text-[18vw]">
             moonlight
           </p>
         </div>
