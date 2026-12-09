@@ -639,20 +639,20 @@ export default function Home() {
             <a className="transition-colors hover:text-ink" href="#faq">FAQ</a>
             <a
               href="/team"
-              className="underline transition-colors hover:text-ink"
+              className="w-full underline transition-colors hover:text-ink sm:w-auto"
             >
               By the team →
             </a>
           </nav>
         </div>
 
-        <div aria-hidden="true" data-progress data-drift-x="150" className="hidden select-none md:block">
-          <p className="mt-10 translate-y-[22%] text-center text-[19vw] leading-[0.8] font-bold tracking-[-0.05em] whitespace-nowrap text-ink/[0.08]">
+        <div aria-hidden="true" data-progress data-drift-x="60" className="mt-8 select-none sm:mt-10">
+          <p className="text-center text-[13.5vw] leading-[0.85] font-bold tracking-[-0.05em] whitespace-nowrap text-ink/[0.08] sm:translate-y-[22%] sm:text-[19vw] sm:leading-[0.8]">
             moonlight
           </p>
         </div>
 
-        <div className="relative mx-auto flex max-w-[1400px] flex-col gap-2 border-t border-ink/10 pt-7 pb-6 text-[12px] text-muted sm:flex-row sm:items-center sm:justify-between sm:py-6">
+        <div className="relative mx-auto flex max-w-[1400px] flex-col gap-2 border-t border-ink/10 pt-7 pb-8 text-[12px] text-muted sm:flex-row sm:items-center sm:justify-between sm:py-6">
           <p>Economics project product concept</p>
           <p>Silent quartz · 30 cm · Hand-assembled (planned)</p>
         </div>
