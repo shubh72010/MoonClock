@@ -632,38 +632,56 @@ export default function Home() {
           aria-hidden="true"
           className="hero-grain pointer-events-none absolute inset-0 opacity-[0.3] mix-blend-overlay"
         />
-        <div className="relative mx-auto flex max-w-[1400px] flex-col items-center gap-5 pt-14 text-center sm:pt-20">
-          <p className="text-[16vw] leading-none font-bold tracking-[-0.04em] whitespace-nowrap text-stone sm:text-[10vw]">
-            Moon Clock<span className="align-super text-[3.5vw] font-medium sm:text-[2vw]">™</span>
-          </p>
-          <p className="max-w-xs text-[15px] leading-[1.6] text-white/55">
-            A moon clock for calm interiors.
-          </p>
-          <nav
-            className="mt-2 flex flex-wrap items-center justify-center gap-x-7 gap-y-3 text-[14px] text-white/65"
-            aria-label="Footer"
-          >
-            <a className="transition-colors hover:text-white" href="#story">Product</a>
-            <a className="transition-colors hover:text-white" href="#details">Details</a>
-            <a className="transition-colors hover:text-white" href="#value">Value</a>
-            <a className="transition-colors hover:text-white" href="#faq">FAQ</a>
-            <a
-              href="/team"
-              className="underline transition-colors hover:text-white"
+        <div className="relative mx-auto max-w-[1400px] pt-14 sm:pt-20">
+          {/* top corners: tiny brand left, links right (footer.design pattern) */}
+          <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:justify-between">
+            <p className="text-[13px] font-medium tracking-[0.32em] text-stone uppercase">
+              Moon Clock<span className="align-super text-[8px]">™</span>
+            </p>
+            <nav
+              className="flex flex-wrap gap-x-6 gap-y-2.5 text-[13px] text-white/60 sm:flex-col sm:items-end sm:gap-y-3"
+              aria-label="Footer"
             >
-              By the team →
-            </a>
-          </nav>
+              <a className="transition-colors hover:text-white" href="#story">Product</a>
+              <a className="transition-colors hover:text-white" href="#details">Details</a>
+              <a className="transition-colors hover:text-white" href="#value">Value</a>
+              <a className="transition-colors hover:text-white" href="#faq">FAQ</a>
+              <a
+                href="/team"
+                className="underline transition-colors hover:text-white"
+              >
+                By the team →
+              </a>
+            </nav>
+          </div>
+
+          {/* the statement */}
+          <p className="mt-14 text-[36px] leading-[1.04] font-medium tracking-[-0.025em] text-stone sm:mt-20 sm:text-[64px]">
+            The{" "}
+            <em className="font-serif font-normal text-sage italic">moon</em>,
+            <br />
+            keeping time.
+          </p>
+          <p className="mt-5 max-w-sm text-[15px] leading-[1.65] text-white/55">
+            A moon clock for calm interiors — silent quartz, 30&nbsp;cm,
+            hand-assembled.
+          </p>
+          <a
+            href="#details"
+            className="mt-8 inline-flex min-h-12 items-center rounded-full bg-white px-7 text-[15px] font-medium text-black transition-colors hover:bg-sage"
+          >
+            See the details ↓
+          </a>
+
+          <div className="mt-16 flex flex-col items-center gap-2 border-t border-white/10 pt-6 text-center text-[12px] text-white/45 sm:flex-row sm:justify-between sm:text-left">
+            <p>Economics project product concept</p>
+            <p>Silent quartz · 30 cm · Hand-assembled (planned)</p>
+          </div>
         </div>
 
-        <div className="relative mx-auto mt-10 flex max-w-[1400px] flex-col items-center gap-2 border-t border-white/10 pt-6 text-center text-[12px] text-white/45 sm:flex-row sm:justify-between sm:text-left">
-          <p>Economics project product concept</p>
-          <p>Silent quartz · 30 cm · Hand-assembled (planned)</p>
-        </div>
-
-        {/* giant cropped wordmark, Framer-footer style */}
-        <div aria-hidden="true" data-progress data-drift-x="60" className="relative mt-6 select-none sm:mt-8">
-          <p className="translate-y-[10%] text-center text-[19vw] leading-[0.78] font-bold tracking-[-0.05em] whitespace-nowrap text-white/[0.17] sm:text-[21vw]">
+        {/* giant solid wordmark cropped off the bottom edge (Baseten pattern) */}
+        <div aria-hidden="true" className="relative mt-2 select-none">
+          <p className="translate-y-[24%] text-center text-[20vw] leading-[0.75] font-bold tracking-[-0.05em] whitespace-nowrap text-stone sm:text-[19vw]">
             moonlight
           </p>
         </div>
