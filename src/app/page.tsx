@@ -622,14 +622,24 @@ export default function Home() {
       </main>
 
       <footer className="relative overflow-hidden bg-ink px-6 text-stone sm:px-10">
+        {/* blurred bleed of the closing-band photo into the footer */}
+        <div aria-hidden="true" className="absolute inset-0 overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=1800&q=80&auto=format&fit=crop&cs=srgb"
+            alt=""
+            loading="lazy"
+            className="photo-duo h-[115%] w-full scale-110 object-cover opacity-55 blur-2xl"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/35 via-black/78 to-black" />
+        </div>
         {/* grain texture, matches the hero */}
         <div
           aria-hidden="true"
           className="hero-grain pointer-events-none absolute inset-0 opacity-[0.3] mix-blend-overlay"
         />
-        <div className="relative mx-auto flex max-w-[1400px] flex-col items-center gap-5 border-t border-white/10 pt-12 text-center sm:pt-16">
-          <p className="text-[13px] font-medium tracking-[0.32em] text-stone uppercase">
-            Moon Clock<span className="align-super text-[8px]">™</span>
+        <div className="relative mx-auto flex max-w-[1400px] flex-col items-center gap-5 border-t border-white/10 pt-14 text-center sm:pt-20">
+          <p className="text-[16vw] leading-none font-bold tracking-[-0.04em] whitespace-nowrap text-stone sm:text-[10vw]">
+            Moon Clock<span className="align-super text-[3.5vw] font-medium sm:text-[2vw]">™</span>
           </p>
           <p className="max-w-xs text-[15px] leading-[1.6] text-white/55">
             A moon clock for calm interiors.
@@ -658,7 +668,7 @@ export default function Home() {
 
         {/* giant cropped wordmark, Framer-footer style */}
         <div aria-hidden="true" data-progress data-drift-x="60" className="relative mt-6 select-none sm:mt-8">
-          <p className="translate-y-[30%] text-center text-[17vw] leading-[0.78] font-bold tracking-[-0.05em] whitespace-nowrap text-white/[0.09] sm:text-[19vw]">
+          <p className="translate-y-[30%] text-center text-[19vw] leading-[0.78] font-bold tracking-[-0.05em] whitespace-nowrap text-white/[0.13] sm:text-[21vw]">
             moonlight
           </p>
         </div>
