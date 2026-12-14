@@ -11,7 +11,11 @@ const specs = [
   { label: "Power", value: "1 × AA battery" },
 ];
 
-const valuePoints: { label: string; text: string; media?: "room" | "product" }[] = [
+const valuePoints: {
+  label: string;
+  text: string;
+  media?: "room" | "product" | "making";
+}[] = [
   {
     label: "Target market",
     text: "Design-conscious homeowners, gift buyers, and people furnishing bedrooms, studios, or living spaces who want decor that is also useful.",
@@ -29,6 +33,7 @@ const valuePoints: { label: string; text: string; media?: "room" | "product" }[]
   {
     label: "Employment & impact",
     text: "The plan is to hand-assemble and pack each clock, creating labour-intensive work at the finishing stage. It’s designed to last with a replaceable battery and repairable parts, making it a better choice for the environment than disposable decor.",
+    media: "making",
   },
 ];
 
@@ -114,7 +119,7 @@ export default function Home() {
           />
 
           <div className="relative z-10 mx-auto flex max-w-[1400px] flex-col sm:block">
-            <h1 className="relative z-10 order-2 -mt-24 max-w-5xl font-serif text-[clamp(38px,11vw,54px)] leading-[1.02] font-normal text-stone sm:order-none sm:mt-0 sm:font-sans sm:text-[clamp(54px,9.5vw,88px)] sm:leading-[0.98] sm:font-medium sm:tracking-[-0.04em] lg:text-[122px]">
+            <h1 className="relative z-20 order-2 -mt-24 max-w-5xl font-serif text-[clamp(38px,11vw,54px)] leading-[1.02] font-normal text-stone sm:order-none sm:mt-0 sm:font-sans sm:text-[clamp(54px,9.5vw,88px)] sm:leading-[0.98] sm:font-medium sm:tracking-[-0.04em] lg:text-[122px]">
               <span className="word-in">A</span>{" "}
               <span className="word-in" style={{ "--d": "0.07s" } as CSSProperties}>clock</span>{" "}
               <span className="word-in" style={{ "--d": "0.14s" } as CSSProperties}>that</span>
@@ -204,10 +209,10 @@ export default function Home() {
             {/* mobile: lead with the object instead of a wall of copy */}
             <figure className="-mx-6 mb-10 sm:hidden" data-reveal>
               <img
-                src="/clock-night.jpg"
-                alt="The Moon Clock glowing against a dark wall"
+                src="/clock-bedroom.jpg"
+                alt="The Moon Clock glowing above a bed at night"
                 loading="lazy"
-                className="aspect-square w-full object-cover"
+                className="aspect-square w-full object-cover object-[center_22%]"
               />
             </figure>
 
@@ -247,6 +252,12 @@ export default function Home() {
                     <br />
                     on schedule.
                   </h3>
+                  <img
+                    src="/clock-detail.jpg"
+                    alt="Close-up of the crumpled moon-textured face and engraved numerals"
+                    loading="lazy"
+                    className="mt-6 aspect-[4/3] w-full rounded-[18px] object-cover object-[center_28%] sm:mt-8 sm:rounded-[24px]"
+                  />
                   <p className="mt-4 max-w-xl text-[15.5px] leading-[1.7] text-muted sm:mt-6 sm:text-[17px] sm:leading-[1.85]">
                     The moon is the design — a quiet moonlit face that makes
                     the Moon Clock feel alive, not static. The hands move in
@@ -266,8 +277,16 @@ export default function Home() {
                   >
                     {point.media === "room" && (
                       <img
-                        src="/Moonlit Modern Living Room.png"
-                        alt="A calm living room, the kind of room the clock is made for"
+                        src="/living-room-night.jpg"
+                        alt="A calm living room at night, lit by the Moon Clock"
+                        loading="lazy"
+                        className="mb-6 aspect-[4/3] w-full rounded-[18px] object-cover lg:hidden"
+                      />
+                    )}
+                    {point.media === "making" && (
+                      <img
+                        src="/clock-making.jpg"
+                        alt="Hands assembling the Moon Clock on a workbench"
                         loading="lazy"
                         className="mb-6 aspect-[4/3] w-full rounded-[18px] object-cover lg:hidden"
                       />
@@ -305,14 +324,14 @@ export default function Home() {
               data-reveal
             >
               <img
-                src="/Moonlit Modern Living Room.png"
-                alt="A calm, neutral living room interior with natural light"
+                src="/clock-day.jpg"
+                alt="The Moon Clock on a plain wall in daylight"
                 loading="lazy"
                 data-parallax="-0.06"
                 className="photo-warm absolute inset-x-0 top-[-10%] h-[120%] w-full object-cover"
               />
               <p className="absolute bottom-5 left-5 rounded-full bg-white/85 px-4 py-2 text-[13px] text-ink backdrop-blur-sm">
-                Made for calm interiors
+                Moonlit face, matte black bezel
               </p>
             </div>
 
@@ -454,6 +473,12 @@ export default function Home() {
                   Everything listed here is what the planned package includes
                   — one box, ready to hang.
                 </p>
+                <img
+                  src="/clock-package.jpg"
+                  alt="The Moon Clock with battery, wall mount kit and box"
+                  loading="lazy"
+                  className="mt-8 aspect-[4/3] w-full rounded-[18px] object-cover sm:rounded-[24px]"
+                />
               </div>
               <div className="space-y-0 sm:space-y-4">
                 {packageItems.map((item, i) => (
