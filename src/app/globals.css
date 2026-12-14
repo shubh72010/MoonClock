@@ -217,6 +217,332 @@ details[open] .faq-body > div {
   background-size: 140px 140px;
 }
 
+/* MOONCLOCK pill hero (see moonclock-hero.tsx). --fs is the one type unit
+   everything derives from; initial CSS is the hairline start state, the
+   WAAPI timeline animates from there, .is-done / reduced-motion = final. */
+.mc-hero {
+  --fs: min(16vh, 9.2vw);
+  --mc-paper: #f2f2f1;
+  --mc-ink: #1d1d1d;
+  --mc-muted: #3a3a3a;
+  --mc-rule: #a9a9a6;
+  position: relative;
+  height: 100svh;
+  overflow: hidden;
+  background: #fff;
+  color: var(--mc-ink);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  font-size: var(--fs);
+}
+.mc-paper {
+  position: absolute;
+  inset: 0;
+  background: var(--mc-paper);
+  opacity: 0;
+}
+.mc-paper svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.mc-nav {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 5;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: calc(var(--fs) * 0.14) calc(var(--fs) * 0.27) 0;
+  font-size: max(12px, calc(var(--fs) * 0.072));
+  font-weight: 450;
+  transform: translateY(-140%);
+}
+.mc-nav nav {
+  display: flex;
+  gap: calc(var(--fs) * 0.11);
+}
+.mc-nav a {
+  color: var(--mc-ink);
+  text-decoration: none;
+}
+.mc-nav a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.mc-nav-side {
+  display: flex;
+  gap: calc(var(--fs) * 0.11);
+  margin: 0;
+  color: var(--mc-muted);
+}
+.mc-stage {
+  position: absolute;
+  top: 43%;
+  left: 50%;
+  z-index: 2;
+  transform: translate(-50%, -50%);
+}
+.mc-word {
+  display: flex;
+  align-items: center;
+  gap: 0.026em;
+  margin: 0;
+  font-size: 1em;
+  font-weight: 800;
+  line-height: 0.8;
+  letter-spacing: -0.045em;
+  white-space: nowrap;
+  color: var(--mc-ink);
+}
+.mc-pill {
+  position: relative;
+  display: block;
+  flex: none;
+  width: 0.012em;
+  height: 1.81em;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #d8d3cf;
+}
+.mc-media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 38%;
+  animation: mcZoom 16s ease-in-out infinite alternate;
+}
+@keyframes mcZoom {
+  from { transform: scale(1.03); }
+  to { transform: scale(1.09); }
+}
+.mc-hairline {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: #b9b9b9;
+}
+.mc-icons {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-inline: 0.24em;
+  color: #fff;
+  opacity: 0;
+  pointer-events: none;
+}
+.mc-icons svg {
+  display: block;
+  flex: none;
+  width: 0.17em;
+  height: 0.17em;
+  opacity: 0.85;
+}
+.mc-speaker {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  pointer-events: auto;
+}
+.mc-wave {
+  transition: opacity 0.25s ease;
+}
+.mc-hero[data-waves="off"] .mc-wave {
+  opacity: 0;
+}
+.mc-foot {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: calc(var(--fs) * 0.12);
+  padding: 0 calc(var(--fs) * 0.27) calc(var(--fs) * 0.16);
+  transform: translateY(160%);
+}
+.mc-foot-copy {
+  flex: none;
+  width: calc(var(--fs) * 1.42);
+  margin: 0;
+  font-size: max(11.5px, calc(var(--fs) * 0.066));
+  font-weight: 450;
+  line-height: 1.45;
+  color: var(--mc-muted);
+}
+.mc-foot-copy::first-letter {
+  float: left;
+  padding-right: 0.06em;
+  font-size: 2.35em;
+  font-weight: 650;
+  line-height: 0.82;
+  color: var(--mc-ink);
+}
+.mc-foot-actions {
+  display: contents;
+}
+.mc-rule {
+  flex: 1;
+  height: 1px;
+  background: var(--mc-rule);
+  transform: scaleX(0);
+  transform-origin: center;
+}
+.mc-cta {
+  flex: none;
+  padding: calc(var(--fs) * 0.075) calc(var(--fs) * 0.17);
+  border: 0;
+  border-radius: 999px;
+  background: #1b1b1b;
+  color: #fff;
+  font-family: inherit;
+  font-size: max(12px, calc(var(--fs) * 0.075));
+  font-weight: 550;
+  cursor: pointer;
+}
+.mc-nav a:focus-visible,
+.mc-cta:focus-visible,
+.mc-speaker:focus-visible {
+  outline: 2px solid var(--mc-ink);
+  outline-offset: 3px;
+}
+/* Final state (resize reset + reduced motion JS path) */
+.mc-hero.is-done .mc-paper { opacity: 1; }
+.mc-hero.is-done .mc-nav,
+.mc-hero.is-done .mc-foot { transform: none; }
+.mc-hero.is-done .mc-rule { transform: scaleX(1); }
+.mc-hero.is-done .mc-icons { opacity: 0.85; }
+.mc-hero.is-done .mc-hairline { opacity: 0; }
+.mc-hero.is-done .mc-pill { width: 3.62em; }
+.mc-hero.is-done .mc-word { gap: 0.085em; }
+
+@media (max-width: 720px) {
+  .mc-hero { --fs: min(23vw, 15vh); }
+  .mc-stage { top: 47%; }
+  .mc-word {
+    flex-direction: column;
+    gap: 0.03em;
+  }
+  .mc-pill {
+    width: calc(100vw - 40px);
+    height: 1.5px;
+  }
+  .mc-media { object-position: 50% 32%; }
+  .mc-hairline {
+    top: 50%;
+    right: 0;
+    bottom: auto;
+    left: 0;
+    height: 2px;
+  }
+  .mc-hero.is-done .mc-pill {
+    width: calc(100vw - 40px);
+    height: calc((100vw - 40px) / 1.85);
+  }
+  .mc-hero.is-done .mc-word { gap: 0.1em; }
+  .mc-nav {
+    padding: 14px 20px 0;
+    font-size: 12.5px;
+  }
+  .mc-nav-side { display: none; }
+  .mc-nav nav { gap: 18px; }
+  .mc-foot {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    padding: 0 20px 20px;
+  }
+  .mc-foot-copy {
+    width: 100%;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .mc-foot-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .mc-cta {
+    height: 38px;
+    padding: 0 20px;
+    font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mc-media { animation: none; }
+  .mc-paper { opacity: 1; }
+  .mc-nav, .mc-foot { transform: none; }
+  .mc-rule { transform: scaleX(1); }
+  .mc-icons { opacity: 0.85; }
+  .mc-hairline { opacity: 0; }
+  .mc-pill { width: 3.62em; }
+  .mc-word { gap: 0.085em; }
+  @media (max-width: 720px) {
+    .mc-pill {
+      width: calc(100vw - 40px);
+      height: calc((100vw - 40px) / 1.85);
+    }
+    .mc-word { gap: 0.1em; }
+  }
+}
+
+/* Ceramics-prompt footer: spiral tiles (footer-spiral.tsx) dissolving into
+   a giant bottom-clipped word with a mono label above its left end. */
+.cer-spiral {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.cer-tile {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: var(--cer-tile, 70px);
+  height: var(--cer-tile, 70px);
+  background-color: #e8e2d4;
+  background-size: cover;
+  background-position: center;
+  offset-rotate: auto;
+  opacity: 0;
+  will-change: offset-distance, opacity;
+}
+.cer-fade {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+  height: min(560px, 62%);
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0.55) 38%,
+    rgba(0, 0, 0, 0.88) 66%,
+    #000 100%
+  );
+}
+.ceramic-word {
+  font-family: var(--font-inter), system-ui, sans-serif;
+  font-size: 250px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  fill: var(--stone);
+}
+
 /* Header: transparent while hero is in view, so the hero black runs under it */
 [data-site-header].on-hero {
   background-color: transparent;

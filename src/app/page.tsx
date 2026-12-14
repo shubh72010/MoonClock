@@ -2,7 +2,10 @@ import type { CSSProperties } from "react";
 import { ClockProduct } from "./clock-product";
 import { CountUp } from "./count-up";
 import { FaqList } from "./faq-list";
+import { FooterSpiral } from "./footer-spiral";
+import { MoonclockHero } from "./moonclock-hero";
 import { Reveal } from "./reveal";
+import { WhatsappOrder } from "./whatsapp-order";
 
 const specs = [
   { label: "Diameter", value: "30 cm" },
@@ -64,32 +67,9 @@ export default function Home() {
     <div className="min-h-full">
       <Reveal />
 
-      {/* Essentia-style bar: logo left, links centre, price pill right */}
-      <header
-        data-site-header
-        className="on-hero sticky top-0 z-40 border-b border-black bg-stone/90 backdrop-blur-md transition-[background-color,border-color] duration-300"
-      >
-        <div className="relative mx-auto flex h-[60px] max-w-[1400px] items-center justify-between px-4 sm:h-[68px] sm:px-10">
-          <a
-            href="#top"
-            className="brand-mark text-[12px] font-medium tracking-[0.32em] text-ink uppercase transition-colors duration-300 sm:text-[19px] sm:tracking-[-0.02em] sm:normal-case"
-          >
-            Moon Clock<span className="align-super text-[8px] sm:text-[10px]">™</span>
-          </a>
-          <nav
-            className="flex items-center gap-3.5 text-[12px] text-ink/70 md:absolute md:left-1/2 md:-translate-x-1/2 md:gap-8 md:text-[15px] md:text-ink/80"
-            aria-label="Primary"
-          >
-            <a className="transition-colors hover:text-ink" href="#story">Product</a>
-            <a className="transition-colors hover:text-ink" href="#details">Details</a>
-            <a className="transition-colors hover:text-ink" href="#value">Value</a>
-          </nav>
-        </div>
-      </header>
-
       <main id="top">
         {/* One unified watermark pinned behind hero + story (Essentia does this) */}
-        <div className="relative -mt-[60px] overflow-clip sm:-mt-[68px]">
+        <div className="relative overflow-clip">
           <div
             aria-hidden="true"
             className="watermark-in pointer-events-none absolute inset-0 z-0 hidden overflow-clip select-none md:block"
@@ -103,104 +83,7 @@ export default function Home() {
             </div>
           </div>
 
-        {/* Hero — Essentia layout: huge sans headline, floating product */}
-        <section
-          data-hero
-          className="relative flex min-h-[calc(100svh-48px)] flex-col justify-center bg-[#000] px-6 pt-[92px] pb-12 sm:block sm:min-h-0 sm:px-10 sm:pt-[132px] sm:pb-14"
-        >
-          {/* grain texture + vignette */}
-          <div
-            aria-hidden="true"
-            className="hero-grain pointer-events-none absolute inset-0 opacity-[0.34] mix-blend-overlay"
-          />
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_52%,rgba(0,0,0,0.6)_100%)]"
-          />
-
-          <div className="relative z-10 mx-auto flex max-w-[1400px] flex-col sm:block">
-            <h1 className="relative z-20 order-2 -mt-24 max-w-5xl font-serif text-[clamp(38px,11vw,54px)] leading-[1.02] font-normal text-stone sm:order-none sm:mt-0 sm:font-sans sm:text-[clamp(54px,9.5vw,88px)] sm:leading-[0.98] sm:font-medium sm:tracking-[-0.04em] lg:text-[122px]">
-              <span className="word-in">A</span>{" "}
-              <span className="word-in" style={{ "--d": "0.07s" } as CSSProperties}>clock</span>{" "}
-              <span className="word-in" style={{ "--d": "0.14s" } as CSSProperties}>that</span>
-              <br />
-              <span className="word-in" style={{ "--d": "0.21s" } as CSSProperties}>follows</span>{" "}
-              <span className="word-in" style={{ "--d": "0.28s" } as CSSProperties}>the</span>{" "}
-              <em
-                className="word-in font-serif font-normal text-sage italic"
-                style={{ "--d": "0.38s" } as CSSProperties}
-              >
-                moon.
-              </em>
-            </h1>
-
-            <div className="order-3 mt-9 flex flex-col gap-5 sm:order-none sm:mt-10 sm:flex-row sm:items-end sm:justify-between">
-              <div className="hero-rise hero-rise-d1 order-2 hidden sm:order-1 sm:block">
-                <div className="flex flex-wrap gap-2">
-                  <span className="rounded-full border border-white/12 bg-white/6 px-3.5 py-1.5 text-[13px] text-white/78">
-                    30 cm across
-                  </span>
-                  <span className="rounded-full border border-white/12 bg-white/6 px-3.5 py-1.5 text-[13px] text-white/78">
-                    Silent quartz
-                  </span>
-                </div>
-                <p className="mt-4 text-[13px] text-white/45">
-                  Moon-inspired wall clock · Economics project concept
-                </p>
-              </div>
-              <p className="hero-rise hero-rise-d2 order-1 max-w-sm text-[17px] leading-[1.35] font-medium tracking-[-0.01em] text-white/72 sm:order-2 sm:text-right sm:text-[24px]">
-                Most clocks tell time. Most decor does nothing. This one does
-                both — quietly.
-              </p>
-            </div>
-
-            <div className="relative z-10 order-1 mt-2 flex justify-center sm:order-none sm:-mt-8 lg:-mt-14">
-              <div data-parallax="0.07" className="relative">
-                {/* warm diffused glow behind the clock face */}
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute left-1/2 top-[48%] h-[78%] w-[78%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle_at_50%_45%,rgba(255,214,140,0.72)_0%,rgba(246,166,72,0.42)_28%,rgba(210,112,40,0.18)_52%,rgba(210,112,40,0)_74%)] blur-2xl"
-                />
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute left-1/2 top-[48%] h-[115%] w-[115%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle_at_50%_50%,rgba(255,196,120,0.18)_0%,rgba(255,170,90,0.08)_38%,rgba(0,0,0,0)_72%)] blur-3xl"
-                />
-                {/* darken lower clock so the overlaid headline stays readable (mobile) */}
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute inset-x-[-6%] bottom-[-3%] z-[1] h-[58%] bg-gradient-to-t from-black via-black/75 to-transparent sm:hidden"
-                />
-                <div className="product-in relative">
-                  <ClockProduct
-                    bare
-                    className="w-[min(84vw,360px)] sm:w-[min(46vw,460px)]"
-                  />
-                </div>
-              </div>
-            </div>
-
-            {/* mobile: price + one action, stacked left like the reference */}
-            <div className="hero-rise hero-rise-d3 order-4 mt-8 sm:hidden">
-              <p className="font-serif text-[36px] leading-none text-stone">
-                ₹1,299
-              </p>
-              <p className="mt-2.5 text-[12.5px] text-white/50">
-                30 cm across · silent quartz
-              </p>
-            </div>
-          </div>
-
-          {/* sits on top of the divider band below the hero (mobile) */}
-          <a
-            href="#details"
-            className="absolute inset-x-6 bottom-0 z-20 flex min-h-12 translate-y-1/2 items-center justify-center rounded-full bg-white px-7 text-[15px] font-medium text-black shadow-[0_18px_40px_rgba(0,0,0,0.45)] transition-colors active:bg-sage sm:hidden"
-          >
-            See the details
-          </a>
-        </section>
-
-        {/* pure-black separator so the next section never bleeds into the hero (mobile) */}
-        <div aria-hidden="true" className="h-12 bg-black sm:hidden" />
+        <MoonclockHero />
 
         {/* Pinned-product story — Essentia 01–04: product stays, text scrolls */}
         <section id="story" className="relative overflow-clip px-6 pt-0 pb-16 sm:px-10 sm:py-36">
@@ -640,12 +523,7 @@ export default function Home() {
                 <em className="font-serif font-normal text-sage italic">moon</em>{" "}
                 time.
               </h2>
-              <a
-                href="#price"
-                className="mt-7 inline-flex min-h-11 items-center rounded-full bg-sage px-7 py-3.5 text-[15px] font-medium text-ink transition-colors hover:bg-brass hover:text-white sm:mt-8"
-              >
-                See the price ↑
-              </a>
+              <WhatsappOrder />
             </div>
           </div>
         </section>
@@ -657,58 +535,42 @@ export default function Home() {
           aria-hidden="true"
           className="hero-grain pointer-events-none absolute inset-0 opacity-[0.3] mix-blend-overlay"
         />
-        <div className="relative mx-auto max-w-[1400px] pt-14 sm:pt-20">
-          {/* top corners: tiny brand left, links right (footer.design pattern) */}
-          <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:justify-between">
-            <p className="text-[13px] font-medium tracking-[0.32em] text-stone uppercase">
-              Moon Clock<span className="align-super text-[8px]">™</span>
-            </p>
-            <nav
-              className="flex flex-wrap gap-x-6 gap-y-2.5 text-[13px] text-white/60 sm:flex-row sm:items-center"
-              aria-label="Footer"
-            >
-              <a className="transition-colors hover:text-white" href="#story">Product</a>
-              <a className="transition-colors hover:text-white" href="#details">Details</a>
-              <a className="transition-colors hover:text-white" href="#value">Value</a>
-              <a className="transition-colors hover:text-white" href="#faq">FAQ</a>
-              <a
-                href="/team"
-                className="underline transition-colors hover:text-white"
-              >
-                By the team →
-              </a>
-            </nav>
-          </div>
-
-          {/* the statement */}
-          <p className="mt-10 text-[36px] leading-[1.04] font-medium tracking-[-0.025em] text-stone sm:mt-14 sm:text-[64px]">
-            The{" "}
-            <em className="font-serif font-normal text-sage italic">moon</em>,
-            <br />
-            keeping time.
-          </p>
-          <p className="mt-5 max-w-sm text-[15px] leading-[1.65] text-white/55">
-            A moon clock for calm interiors — silent quartz, 30&nbsp;cm,
-            hand-assembled.
+        <FooterSpiral />
+        <div aria-hidden="true" className="cer-fade" />
+        <div className="relative z-[3] mx-auto flex max-w-[1400px] items-center justify-between pt-10 sm:pt-14">
+          <p className="text-[13px] font-medium tracking-[0.32em] text-stone uppercase">
+            Moon Clock<span className="align-super text-[8px]">™</span>
           </p>
           <a
-            href="#details"
-            className="mt-8 inline-flex min-h-12 items-center rounded-full bg-white px-7 text-[15px] font-medium text-black transition-colors hover:bg-sage"
+            href="/team"
+            className="text-[13px] text-white/60 underline transition-colors hover:text-white"
           >
-            See the details ↓
+            By the team →
           </a>
-
-          <div className="mt-16 flex flex-col items-center gap-2 border-t border-white/10 pt-6 text-center text-[12px] text-white/45 sm:flex-row sm:justify-between sm:text-left">
-            <p>Economics project product concept</p>
-            <p>Silent quartz · 30 cm · Hand-assembled (planned)</p>
-          </div>
         </div>
 
-        {/* giant solid wordmark cropped off the bottom edge (Baseten pattern) */}
-        <div aria-hidden="true" className="relative mt-6 pb-5 select-none sm:mt-8">
-          <p className="text-center text-[16vw] leading-[0.95] font-bold tracking-[-0.05em] whitespace-nowrap text-stone sm:text-[18vw]">
-            moonlight
-          </p>
+        {/* giant word fitted to the full width, fully visible; tiles
+            spiral behind it and dissolve into the fade. */}
+        <div
+          aria-hidden="true"
+          className="relative z-[2] -mx-6 mt-44 select-none sm:-mx-10 sm:mt-28"
+        >
+          <svg
+            className="block h-auto w-full"
+            viewBox="0 0 1200 265"
+            preserveAspectRatio="xMidYMax meet"
+            focusable="false"
+          >
+            <text
+              x="10"
+              y="200"
+              textLength="1180"
+              lengthAdjust="spacingAndGlyphs"
+              className="ceramic-word"
+            >
+              moonlight
+            </text>
+          </svg>
         </div>
       </footer>
     </div>

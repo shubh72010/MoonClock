@@ -1,9 +1,14 @@
 import type { Metadata } from "next";
-import { DM_Sans, Instrument_Serif } from "next/font/google";
+import { DM_Sans, Instrument_Serif, Inter } from "next/font/google";
 import "./globals.css";
 
 const dmSans = DM_Sans({
   variable: "--font-dm-sans",
+  subsets: ["latin"],
+});
+
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
 });
 
@@ -37,7 +42,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${dmSans.variable} ${instrumentSerif.variable} h-full`}>
+    <html lang="en" className={`${dmSans.variable} ${inter.variable} ${instrumentSerif.variable} h-full`}>
       <body className="min-h-full bg-stone text-ink antialiased">{children}</body>
     </html>
   );
