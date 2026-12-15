@@ -42,19 +42,13 @@ Now, Kavyansh will explain the financial side — cost, price and profit — and
 
 Thank you, Anuj.
 
-Let us look at the numbers. Our estimated production cost for one Moon Wall Clock is ₹950. Our selling price is ₹1,299. So the profit per clock is ₹349 — a 26.87% profit margin on the selling price, and a 36.74% markup on the production cost.
+The numbers first: cost ₹950, price ₹1,299, profit ₹349 per clock — a 26.87% margin on selling price and a 36.74% markup on cost. Margin measures profit on price, markup on cost: same ₹349, two bases. We began with ₹780 pooled capital — 7 × ₹100 plus ₹80 for materials.
 
-In economics, Total Cost is divided into Total Fixed Cost and Total Variable Cost: Total Cost equals Total Fixed Cost plus Total Variable Cost. For each clock, the ₹950 — materials, quartz movement, paint, putti and finishing labour — is our variable cost, because it is incurred on every unit produced. Fixed cost is the one-time expense of tools and equipment, shared across every clock we make. And Total Revenue minus Total Cost gives profit: ₹1,299 minus ₹950 equals ₹349 per clock.
+The concepts behind them: Revenue is price × units sold, so ₹1,299 per clock. Total Cost = Fixed Cost + Variable Cost — our ₹950 (materials, movement, paint, putti, labour) is variable cost, incurred on every unit; fixed cost is one-time tools and equipment, shared across all units. Profit = Total Revenue − Total Cost = ₹349. And value addition, shown in the making, creates this gap: processing and design raise market value far above raw-material cost.
 
-These numbers rest on four economics concepts. Revenue is the total income from sales — price multiplied by units sold — so revenue per clock is simply our ₹1,299. Pricing is setting that price from cost analysis: it must recover cost and leave a margin, which is why ₹950 of cost becomes a ₹1,299 price. Margin and markup measure that gap differently: margin is profit on the selling price, markup is profit on the cost. And value addition — which Anuj just showed in the making — is what creates this gap in the first place: processing and design raise a product’s market value far above its raw-material cost.
+At the same cost and price, every clock adds ₹349: 1 clock ₹349, 2 → ₹698, 5 → ₹1,745, 10 → ₹3,490.
 
-At the same cost and price, here is the picture at different sales levels. Selling 1 clock gives ₹349 surplus. Selling 2 gives ₹698. Selling 5 gives ₹1,745. And selling 10 gives ₹3,490 — every additional clock adds the same ₹349.
-
-We started with pooled capital: seven members, ₹100 each, plus ₹80 extra for materials — ₹780 to begin.
-
-This production also creates work and protects resources — two more concepts: employment generation, the creation of livelihood opportunities through production, and resource utilisation, the efficient use of available resources, including leftovers, instead of wasting them. Most of the product is reused material given new value: the old clock’s mechanism and base were reused, cardboard was shaped into the moon body, and leftover paint and putti finished it — new material only where needed: the silent quartz movement, the battery and fresh paint colours. Reusing first keeps cost low, cuts demand for fresh resources, and keeps useful things out of the bin. And because the clock is handmade at every stage, it creates skilled work: collectors, shapers, painters, finishers, assemblers, packers and local sellers, growing as orders grow.
-
-Our target customers are people furnishing bedrooms, studios and living rooms, and gift buyers looking for distinctive handmade décor. We will sell through demonstrations, school exhibitions, local stalls and word of mouth — showing the making process, so customers see the workmanship behind the price.
+Impact: this is resource utilisation — efficient use of available resources, including leftovers. Most of the product is reused material: old mechanism and base, cardboard body, leftover paint and putti; new only where needed — movement, battery, fresh paints. Because the work is handmade, it also generates employment: collectors, shapers, painters, finishers, assemblers, packers and sellers. Our buyers are homeowners and gift buyers seeking distinctive handmade décor, reached through demonstrations, exhibitions, stalls and word of mouth.
 
 Now, Siddharth will conclude our presentation.
 
