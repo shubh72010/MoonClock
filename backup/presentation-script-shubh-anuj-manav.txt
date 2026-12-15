@@ -1,0 +1,58 @@
+MOON WALL CLOCK — PRESENTATION SCRIPT (SHUBH · ANUJ · MANAV)
+Speaking order: Shubh (intro, economic causes, outcome) → Anuj
+(manufacturing + benefits) → Manav (conclusion + ending).
+Total: about 6–7 minutes. All figures match the project file and
+slides exactly: cost ₹950 · price ₹1,299 · profit ₹349 ·
+margin 26.87% · markup 36.74%.
+
+=================================================================
+1. SHUBH — Intro, economic causes, outcome
+=================================================================
+
+Good morning, respected ma’am and everyone present here.
+
+In a classroom full of project ideas, we wanted to do something different: create a product that is not only presentable, but also practical and useful in everyday life. That is why we chose the Moon Wall Clock — a moon-inspired wall clock that works as both a timekeeping device and a decorative item.
+
+Why this product? Because of three economic causes — problems we identified around us. One: useful material ends up thrown away, and the labour already spent on it is lost with it. Two: home décor competes only on looks and cheapness, so buyers get nothing more. Three: mass-made décor carries no story and creates almost no local work. We saw an opportunity between waste on one side and boring décor on the other.
+
+So our project asks: can discarded materials, plus human skill, become a product with real market value? Our objectives were to create a practical home product, demonstrate value addition, explore cost-effective small-scale production, reduce wastage, understand pricing, total variable cost, revenue and profit — and show how production creates employment.
+
+The outcome: a 30 cm moon-faced wall clock, silent quartz movement, one AA battery — made mostly from reused material, priced at ₹1,299 against a production cost of ₹950.
+
+Now, Anuj will explain how it was manufactured, and its benefits.
+
+=================================================================
+2. ANUJ — Manufacturing + benefits (faide)
+=================================================================
+
+Thank you, Shubh.
+
+I will explain how the clock was made. First, we collected old clock parts and cardboard and prepared the base. Then we shaped the round moon body, applied putti and sanded it smooth. Next came painting — grey moon texture, speckled spots, solid black frame — and the numerals: drilled holes, engraved numerals, fixed one by one. Finally we fitted the mechanism and battery, packed the wall-mount kit, and polished and checked the finished clock.
+
+Most of the product is reused material given new value — the old mechanism and base, cardboard body, leftover paint and putti — with new parts only where needed: silent quartz movement, battery, fresh paints. That reuse is resource utilisation, and the shaping, painting and finishing are value addition: discarded inputs become a ₹1,299 product.
+
+Now the benefits. For the buyer: two purchases in one object — accurate, silent timekeeping plus a décor statement piece; 30 cm across, one replaceable AA battery, repairable parts, built to last. For the maker: ₹349 profit per clock — a 26.87% margin on price, 36.74% markup on cost. In economics terms, our ₹950 per clock — materials, movement, paint, putti, labour — is variable cost, and Total Cost = Fixed Cost + Variable Cost, where fixed cost is one-time tools and equipment shared across units. Profit = Revenue − Total Cost = ₹1,299 − ₹950 = ₹349. Every extra clock adds the same ₹349: 2 clocks ₹698, 5 clocks ₹1,745, 10 clocks ₹3,490.
+
+For workers and the environment: handmade production generates employment — collectors, shapers, painters, finishers, assemblers, packers, sellers — and reusing materials cuts fresh-resource demand and keeps useful things out of the bin. We started with ₹780 pooled capital: 7 × ₹100 plus ₹80 for materials.
+
+Now, Manav will conclude our presentation.
+
+=================================================================
+3. MANAV — Conclusion + ending
+=================================================================
+
+Thank you, Anuj.
+
+We also got things wrong, and fixed them: a numeral error, corrected; a flat, boring face, fixed with layered moon texture and a matte black bezel; rough edges, fixed with putti, sandpaper and layered paint. That finishing work is exactly what the price pays for.
+
+To conclude: the Moon Wall Clock is more than a decorative object. It connects the core ideas of our subject — production, value addition, resource utilisation, cost, pricing, revenue, profit, employment generation and environmental responsibility — in one real, marketable product. Classroom economics, made by hand, from things headed for the bin.
+
+One clock. Two purchases in one object: timekeeping, and décor.
+
+Thank you for your time and attention.
+
+— END OF SCRIPT —
+If asked (not spoken): 30 cm diameter, 4.2 cm deep; silent quartz,
+steps once a second; 1 × AA battery. Moon is design only — no phase
+tracking, no lamp. Numbers questions → Anuj. Making questions → Anuj.
+Concept and outcome questions → Shubh. Conclusion → Manav.

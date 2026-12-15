@@ -1,5 +1,5 @@
 MOON WALL CLOCK — QUESTION BANK: WHAT MA'AM CAN ASK
-For Shubh, Anuj and Kavyansh. Every answer matches the project file,
+For Shubh, Anuj and Manav. Every answer matches the project file,
 slides and website exactly. Numbers: cost ₹950 · price ₹1,299 ·
 profit ₹349 · margin 26.87% · markup 36.74%.
 
@@ -88,7 +88,7 @@ Q23. Which economic concepts does this project cover?
 Ans: Production, value addition, resource utilisation, cost (TVC, TFC, TC), pricing, revenue, profit, margin and markup, employment generation and environmental responsibility.
 
 Q24. Who did what in the team?
-Ans: Shubh — opening and concept, website. Anuj — project lead, build, assembly and finishing, production presentation. Kavyansh — design and final coat, economics presentation. Siddharth — build co-lead, file and cover, conclusion presentation. Money questions go to Kavyansh, making questions to Anuj, opening and concept questions to Shubh, conclusion questions to Siddharth.
+Ans: Shubh — intro, economic causes and outcome, website. Anuj — project lead, build, assembly and finishing, manufacturing and benefits presentation. Manav — payments, conclusion presentation. Money and making questions go to Anuj, concept and outcome questions to Shubh, conclusion questions to Manav.
 
 ===
 F. RAPID-FIRE — ANSWER IN ONE LINE
