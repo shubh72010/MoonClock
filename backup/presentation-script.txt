@@ -1,0 +1,110 @@
+MOON WALL CLOCK — GROUP PRESENTATION SCRIPT (REVISED, ALIGNED)
+Speaking order: Shubh → Kavyansh → Anuj → Siddharth → Manav → Krit → Aryan.
+All figures and claims match the slides (Moon_Clock_Economics_Project.pptx)
+and the website (themoonclock.vercel.app) exactly.
+
+1. SHUBH — Opening and introduction
+
+Good morning, respected ma’am and everyone present here.
+
+In a classroom full of project ideas, we wanted to do something different: create a product that is not only presentable, but also practical and useful in everyday life.
+
+That is why we chose the Moon Wall Clock.
+
+It is a decorative home-décor product that also serves a basic function: telling time. But our project is not just about making a clock. It is about understanding how an idea, materials and human effort can be converted into a product that has market value.
+
+Through this project, we will explain its production, economics, environmental considerations and employment potential.
+
+Now, Kavyansh will explain the concept behind our product and why we selected it.
+
+2. KAVYANSH — Product concept and value addition
+
+Thank you, Shubh.
+
+Our product is a moon-inspired wall clock designed to work as both a timekeeping device and a decorative item.
+
+We selected this idea because it is practical, has a clear use, and can appeal to people who want something distinctive for their homes. We saw useful material being thrown away on one side, and boring, mass-made décor on the other — the Moon Clock sits between the two.
+
+An important economic concept behind it is value addition. We start with basic materials and improve them through design, shaping, surface preparation, painting and decoration. These processes turn separate inputs into a finished product with greater utility and market appeal.
+
+The product therefore combines usefulness with creative design.
+
+Now, Anuj will take you through how the clock was made.
+
+3. ANUJ — Manufacturing and production
+
+Thank you, Kavyansh.
+
+I will explain the production process.
+
+The clock was made through several stages. First, we collected old clock parts and cardboard and prepared the base. Then we shaped the round moon body, applied putti and sanded it smooth, followed by painting and decorative detailing — drilled holes and engraved numerals, fixed one by one. After that, the clock components were fitted, battery fitted and wall-mount kit packed, and the final product checked and polished.
+
+Each stage required time, effort and attention to detail. This makes the process suitable for small-scale production, where different tasks can be handled by people with different skills.
+
+The quality of the final product depends not only on the materials but also on the workmanship involved.
+
+Now, Siddharth will explain the financial side of our project.
+
+4. SIDDHARTH — Cost, selling price and profit
+
+Thank you, Anuj.
+
+Let us look at the economics of our product.
+
+Our estimated production cost for one Moon Wall Clock is ₹950. We have proposed a selling price of ₹1,299.
+
+So the profit per clock is ₹349. That is a 26.9% margin on the selling price, and a 36.7% return on the ₹950 cost.
+
+In economics, Total Cost is divided into Total Fixed Cost and Total Variable Cost: Total Cost equals Total Fixed Cost plus Total Variable Cost. For each clock, the ₹950 production cost — materials, quartz movement, paint, putti and finishing labour — is our variable cost. Fixed cost is the one-time setup of tools and equipment, shared across every clock we produce.
+
+We started with pooled capital: seven members, ₹100 each, plus ₹80 extra for materials — ₹780 in total to begin.
+
+Next, Manav will explain the environmental and employment aspects.
+
+5. MANAV — Environment and employment generation
+
+Thank you, Siddharth.
+
+Our project also considers the environment and employment.
+
+Most of this product is reused material given new value. The old clock’s mechanism and base were reused, cardboard was shaped into the moon body, and leftover paint and putti finished it. New material was bought only where needed — the silent quartz movement, the AA battery, fresh paint colours, sandpaper and hand tools. Reusing first keeps cost down, keeps useful things out of the bin, and reduces the demand for fresh resources.
+
+The production process also creates work. Each stage uses hands and skill, not heavy machinery: collectors, shapers, painters, finishers, assemblers, packers and local sellers. As production expands, these tasks can be shared among more people.
+
+Now, Krit will explain how we plan to market and sell the product.
+
+6. KRIT — Marketing and selling strategy
+
+Thank you, Manav.
+
+A product is successful only when people find it useful and are willing to buy it.
+
+Our target customers include people furnishing bedrooms, studios and living spaces, and gift buyers looking for unique handmade décor.
+
+We can promote the Moon Wall Clock through product demonstrations, school exhibitions, local stalls and word of mouth. We can also show the making process so customers understand the effort and workmanship behind it.
+
+Our selling price is ₹1,299, against a production cost of ₹950 — an honest price for a handmade, decor-grade clock.
+
+Good design, reliable clock functioning and neat finishing are important for customer satisfaction.
+
+Finally, Aryan will conclude our presentation.
+
+7. ARYAN — What we got wrong, and conclusion
+
+Thank you, Krit.
+
+We also got things wrong, and fixed them. A numeral error in the first version — caught and corrected. A plain face that felt flat and boring — fixed with layered moon texture and a matte black bezel. Rough edges and uneven texture — fixed with putti, sandpaper and layered speckle paint. That finishing work is exactly what the price pays for.
+
+To conclude, the Moon Wall Clock is more than a decorative object. It demonstrates how creativity, materials and labour can come together to produce something useful and marketable.
+
+Through this project, we have explored important economic concepts such as production, value addition, cost, selling price, revenue, profit and employment generation.
+
+Our aim was to create something practical while connecting classroom economics to a real product — one clock, made by seven students from things headed for the bin.
+
+Thank you for your time and attention.
+
+— END OF SCRIPT —
+Delivery notes (not spoken): cost questions → Siddharth; build questions → Anuj.
+Specs if asked: 30 cm diameter, 4.2 cm deep, silent quartz movement,
+1 × AA battery. The moon is design — the clock does not track moon phases,
+and has no lamp; it is a clock and a décor piece.

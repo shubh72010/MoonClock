@@ -31,11 +31,11 @@ const valuePoints: {
   },
   {
     label: "Cost & production",
-    text: "Priced at ₹1,299 (cost ₹950, margin ~₹350) with a simple, reliable quartz movement — keeping production cost-effective and efficient.",
+    text: "Priced at ₹1,299 (cost ₹950, profit ₹349) with a simple, reliable quartz movement — keeping production cost-effective and efficient.",
   },
   {
     label: "Employment & impact",
-    text: "The plan is to hand-assemble and pack each clock, creating labour-intensive work at the finishing stage. It’s designed to last with a replaceable battery and repairable parts, making it a better choice for the environment than disposable decor.",
+    text: "Each clock is hand-assembled and packed by hand, creating labour-intensive work at the finishing stage. Most of the product is reused material given new value — the old clock’s mechanism and base, cardboard shaped into the moon body, leftover paint and putti — with new parts bought only where needed: the silent quartz movement and battery. Replaceable battery, repairable parts, nothing disposable.",
     media: "making",
   },
 ];
@@ -421,7 +421,7 @@ export default function Home() {
                   Cost to make · ₹950
                 </span>
                 <span className="sm:rounded-full sm:bg-white/50 sm:px-3.5 sm:py-1.5">
-                  Margin · ≈ ₹350
+                  Profit · ₹349 · 26.9% margin
                 </span>
               </div>
               <p className="mt-5 text-[13px] text-ink/70 sm:mt-6 sm:text-ink/55">
@@ -520,7 +520,7 @@ export default function Home() {
                 Calm rooms,
                 <br />
                 kept on{" "}
-                <em className="font-serif font-normal text-sage italic">moon</em>{" "}
+                <em className="font-serif font-normal text-sage italic">perfect</em>{" "}
                 time.
               </h2>
               <WhatsappOrder />

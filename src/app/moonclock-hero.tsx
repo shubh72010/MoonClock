@@ -366,7 +366,7 @@ export function MoonclockHero() {
       <div ref={footRef} className="mc-foot">
         <p className="mc-foot-copy">
           Meet the Moon Clock — a moonlit wall clock with a silent quartz
-          movement, made to keep calm rooms on lunar time.
+          movement, made to keep calm rooms perfectly on time.
         </p>
         <div className="mc-foot-actions">
           <div ref={ruleRef} className="mc-rule" aria-hidden="true" />
