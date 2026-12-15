@@ -1,0 +1,74 @@
+MOON WALL CLOCK — PRESENTATION SCRIPT FOR 3 PEOPLE
+Speaking order: Shubh (opening) → Anuj (manufacturing) → Kavyansh
+(economics + impact) → Shubh (closing). Total: about 7–8 minutes.
+All figures match the project file and slides exactly:
+cost ₹950 · price ₹1,299 · profit ₹349 · margin 26.87% · markup 36.74%.
+
+=================================================================
+1. SHUBH — Opening
+=================================================================
+
+Good morning, respected ma’am and everyone present here.
+
+In a classroom full of project ideas, we wanted to do something different: create a product that is not only presentable, but also practical and useful in everyday life.
+
+That is why we chose the Moon Wall Clock — a moon-inspired wall clock that works as both a timekeeping device and a decorative item. Our project is not just about making a clock; it is about understanding how an idea, materials and human effort can be converted into a product that has market value.
+
+We saw useful material being thrown away on one side, and boring, mass-made décor on the other. The Moon Clock sits between the two.
+
+Our project has six objectives. One: create a practical product that can be used in homes. Two: demonstrate value addition through designing, shaping, painting and finishing. Three: explore cost-effective, small-scale production. Four: use available materials efficiently and reduce wastage. Five: understand pricing, total variable cost, revenue and profit. Six: explain how production can create employment for people with relevant skills.
+
+Now, Anuj will explain how the clock was actually made.
+
+=================================================================
+2. ANUJ — Manufacturing and production
+=================================================================
+
+Thank you, Shubh.
+
+I will explain how the clock was made.
+
+The clock was made in stages. First, we collected old clock parts and cardboard and prepared the base. Then we shaped and built the round moon body, applied putti on the sides and sanded it smooth with sandpaper. Next came painting — the grey moon texture, speckled spots and a solid black frame — and the numerals: drilled holes with engraved numerals, fixed one by one. After that, we fitted the clock components and battery, packed the wall-mount kit, and gave the final product a polish and a full check.
+
+Each stage required time, effort and attention to detail, and every stage added value. That is the economics of our process: basic, discarded materials — an old clock, cardboard, leftover paint — become a finished product worth ₹1,299 through designing, shaping, surface preparation, painting, detailing and assembly. The design and workmanship make the final product worth far more than its separate raw inputs.
+
+This also makes the process suitable for small-scale production, where tasks such as base preparation, surface finishing, painting, decoration, assembly and quality checking can be distributed among workers according to their skills.
+
+Now, Kavyansh will explain the financial side — cost, price and profit — and the impact of the project.
+
+=================================================================
+3. KAVYANSH — Economics and impact
+=================================================================
+
+Thank you, Anuj.
+
+Let us look at the numbers. Our estimated production cost for one Moon Wall Clock is ₹950. Our selling price is ₹1,299. So the profit per clock is ₹349 — a 26.87% profit margin on the selling price, and a 36.74% markup on the production cost.
+
+In economics, Total Cost is divided into Total Fixed Cost and Total Variable Cost: Total Cost equals Total Fixed Cost plus Total Variable Cost. For each clock, the ₹950 — materials, quartz movement, paint, putti and finishing labour — is our variable cost, because it is incurred on every unit produced. Fixed cost is the one-time expense of tools and equipment, shared across every clock we make. And Total Revenue minus Total Cost gives profit: ₹1,299 minus ₹950 equals ₹349 per clock.
+
+At the same cost and price, here is the picture at different sales levels. Selling 1 clock gives ₹349 surplus. Selling 2 gives ₹698. Selling 5 gives ₹1,745. And selling 10 gives ₹3,490 — every additional clock adds the same ₹349.
+
+We started with pooled capital: seven members, ₹100 each, plus ₹80 extra for materials — ₹780 to begin.
+
+This production also creates work and protects resources. Most of the product is reused material given new value: the old clock’s mechanism and base were reused, cardboard was shaped into the moon body, and leftover paint and putti finished it — new material only where needed: the silent quartz movement, the battery and fresh paint colours. Reusing first keeps cost low, cuts demand for fresh resources, and keeps useful things out of the bin. And because the clock is handmade at every stage, it creates skilled work: collectors, shapers, painters, finishers, assemblers, packers and local sellers, growing as orders grow.
+
+Our target customers are people furnishing bedrooms, studios and living rooms, and gift buyers looking for distinctive handmade décor. We will sell through demonstrations, school exhibitions, local stalls and word of mouth — showing the making process, so customers see the workmanship behind the price. Our price is ₹1,299 for a clock that is 30 cm across, silent, repairable, and built to last.
+
+Now, Shubh will conclude our presentation.
+
+=================================================================
+4. SHUBH — Closing
+=================================================================
+
+Thank you, Kavyansh.
+
+To conclude: the Moon Wall Clock is more than a decorative object. It demonstrates how creativity, materials and labour can come together to produce something useful, marketable and responsible. Through this project, we explored production, value addition, cost, pricing, revenue, profit, employment generation and environmental responsibility — classroom economics, connected to a real product.
+
+One clock. Two purchases in one object: timekeeping and décor. Made by students, from things headed for the bin.
+
+Thank you for your time and attention.
+
+— END OF SCRIPT —
+If asked (not spoken): 30 cm diameter, 4.2 cm deep; silent quartz,
+steps once a second; 1 × AA battery, replaceable. The moon is design
+only — no phase tracking, no lamp.
