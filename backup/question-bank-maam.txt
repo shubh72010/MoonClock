@@ -88,7 +88,7 @@ Q23. Which economic concepts does this project cover?
 Ans: Production, value addition, resource utilisation, cost (TVC, TFC, TC), pricing, revenue, profit, margin and markup, employment generation and environmental responsibility.
 
 Q24. Who did what in the team?
-Ans: Shubh — concept opening, website and conclusion. Anuj — project lead, build, assembly and finishing, production presentation. Kavyansh — design and final coat, economics presentation. Money questions go to Kavyansh, making questions to Anuj, concept and closing questions to Shubh.
+Ans: Shubh — opening and concept, website. Anuj — project lead, build, assembly and finishing, production presentation. Kavyansh — design and final coat, economics presentation. Siddharth — build co-lead, file and cover, conclusion presentation. Money questions go to Kavyansh, making questions to Anuj, opening and concept questions to Shubh, conclusion questions to Siddharth.
 
 ===
 F. RAPID-FIRE — ANSWER IN ONE LINE

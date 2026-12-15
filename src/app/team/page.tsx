@@ -4,7 +4,7 @@ const members = [
   { name: "Shubh", detail: "Website builder, copywriter and presenter — made the Moon Clock site, wrote the pitch and led the presentation." },
   { name: "Anuj", detail: "Project lead — drove the build, final assembly and finishing, and presented the production process." },
   { name: "Kavyansh", detail: "Group leader — took the design and finishing through to the final coat." },
-  { name: "Siddharth Singh", detail: "Build co-lead — co-led the build, handled the project file and cover, and presented cost, price and profit." },
+  { name: "Siddharth Singh", detail: "Build co-lead — co-led the build, handled the project file and cover, and presented the conclusion." },
   { name: "Manav", detail: "Handled payments and helped in presenting." },
   { name: "Aryan yadav", detail: "Contributed ideas and submissions." },
   { name: "Krit", detail: "Contributed to the project file only." },
