@@ -468,7 +468,9 @@ details .faq-body > div {
     width: calc(100vw - 40px);
     height: calc((100vw - 40px) / 1.85);
   }
-  .js .mc-pill { height: 1.5px; }
+  /* Mobile opens vertically: keep full width, only height collapses
+     (base .js width:0.012em would otherwise win on specificity). */
+  .js .mc-pill { width: calc(100vw - 40px); height: 1.5px; }
   .mc-media { object-position: 50% 32%; }
   .mc-hairline {
     top: 50%;
