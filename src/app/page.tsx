@@ -254,13 +254,13 @@ export default function Home() {
         <section className="relative overflow-clip">
           <div className="relative h-[62vh] min-h-[420px] overflow-hidden">
             <img
-              src="https://images.unsplash.com/photo-1479090793912-eb9929f4fdb2?w=1800&q=80&auto=format&fit=crop&cs=srgb"
+              src="/moon-night.jpg"
               alt="The moon against a dark night sky"
               loading="lazy"
               data-parallax="-0.07"
               className="photo-duo absolute inset-x-0 top-[-10%] h-[120%] w-full object-cover"
             />
-            <div className="absolute inset-0 bg-ink/35" />
+            <div className="absolute inset-0 bg-[rgba(26,26,24,0.35)]" />
             <div className="relative flex h-full flex-col items-center justify-center px-6 text-center">
               <p
                 className="blur-in max-w-3xl text-[28px] leading-[1.12] font-medium tracking-[-0.025em] text-white sm:text-[56px] sm:leading-[1.05] sm:tracking-[-0.03em]"
@@ -271,7 +271,7 @@ export default function Home() {
                   This one tells time.
                 </span>
               </p>
-              <p className="mt-4 max-w-xl text-[15px] leading-[1.7] text-white/80 sm:mt-5 sm:text-[16px] sm:leading-[1.8]">
+              <p className="mt-4 max-w-xl text-[15px] leading-[1.7] text-[rgba(255,255,255,0.85)] sm:mt-5 sm:text-[16px] sm:leading-[1.8]">
                 Moon-inspired design and a silent quartz movement, in one
                 quiet object for calm rooms.
               </p>
@@ -497,13 +497,13 @@ export default function Home() {
         <section className="relative overflow-clip">
           <div className="relative flex h-[62vh] min-h-[400px] items-center justify-center overflow-hidden">
             <img
-              src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=1800&q=80&auto=format&fit=crop&cs=srgb"
+              src="/star-sky.jpg"
               alt="Starry night sky"
               loading="lazy"
               data-parallax="0.18"
               className="photo-duo absolute inset-x-0 top-[-15%] h-[130%] w-full object-cover"
             />
-            <div className="absolute inset-0 bg-ink/40" />
+            <div className="absolute inset-0 bg-[rgba(26,26,24,0.4)]" />
             {/* fade the photo out at the bottom so the footer blend starts dark */}
             <div
               aria-hidden="true"

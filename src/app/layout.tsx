@@ -31,11 +31,11 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://themoonclock.vercel.app"),
   title: "Moon Clock — Moon-Inspired Clock",
   description:
-    "A moon-inspired lamp-and-clock designed as home decor. Moon Clock pairs silent quartz movement with honest materials.",
+    "A moon-inspired wall clock designed as home decor. Moon Clock pairs silent quartz movement with honest materials.",
   openGraph: {
     title: "Moon Clock — Moon-Inspired Clock",
     description:
-      "A moon-inspired lamp-and-clock designed as home decor. Moon Clock pairs silent quartz movement with honest materials.",
+      "A moon-inspired wall clock designed as home decor. Moon Clock pairs silent quartz movement with honest materials.",
     url: "https://themoonclock.vercel.app",
     siteName: "Moon Clock",
     type: "website",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Moon Clock — Moon-Inspired Clock",
     description:
-      "A moon-inspired lamp-and-clock designed as home decor. Moon Clock pairs silent quartz movement with honest materials.",
+      "A moon-inspired wall clock designed as home decor. Moon Clock pairs silent quartz movement with honest materials.",
   },
 };
 

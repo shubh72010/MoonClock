@@ -120,16 +120,30 @@ html.force-visible .blur-in {
   animation: twinkle 3.8s ease-in-out infinite;
 }
 
-/* FAQ open/close animation */
-details .faq-body {
-  display: grid !important;
-  grid-template-rows: 0fr;
-  opacity: 0;
-  transition: grid-template-rows 420ms cubic-bezier(0.22, 1, 0.36, 1), opacity 300ms ease;
-}
-details[open] .faq-body {
-  grid-template-rows: 1fr;
-  opacity: 1;
+/* FAQ (native details): closed content is display:none in every browser —
+   no JS or grid-animation support needed. Animation only where supported. */
+details .faq-body { display: none; }
+details[open] .faq-body { display: grid; }
+details[open] .faq-icon { transform: rotate(45deg); }
+.faq-icon { transition: transform 300ms ease; }
+@supports (grid-template-rows: 0fr) {
+  details .faq-body {
+    display: grid !important;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    transition: grid-template-rows 420ms cubic-bezier(0.22, 1, 0.36, 1), opacity 300ms ease;
+  }
+  details[open] .faq-body {
+    grid-template-rows: 1fr;
+    opacity: 1;
+  }
+  details .faq-body > div {
+    transform: translateY(-6px);
+    transition: transform 320ms ease;
+  }
+  details[open] .faq-body > div {
+    transform: translateY(0);
+  }
 }
 details .faq-body > div {
   overflow: hidden;
@@ -145,10 +159,7 @@ details .faq-body > div {
     opacity: 0.55;
   }
 }
-details .faq-body > div {
-  transform: translateY(-6px);
-  transition: transform 320ms ease;
-}
+
 
 /* Essentia blur-in text system, observed in its source:
    per-word spans start opacity .001 / blur(5px) / translateY(10px),
@@ -216,9 +227,6 @@ details .faq-body > div {
 }
 @media (prefers-reduced-motion: reduce) {
   .floaty { animation: none; }
-}
-details[open] .faq-body > div {
-  transform: translateY(0);
 }
 
 /* Hero grain texture (dark hero only) */
