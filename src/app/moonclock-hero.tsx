@@ -47,8 +47,15 @@ export function MoonclockHero() {
 
     const mobile = window.matchMedia("(max-width: 720px)").matches;
     const out: Animation[] = [];
-    const add = (el: Element, frames: Keyframe[]) =>
-      out.push(el.animate(frames, { duration: DURATION, fill: FILLS }));
+    // Per-animation try/catch: old Chrome may reject one property (gap,
+    // clip-path, or animate itself) — skip that piece, keep the timeline.
+    const add = (el: Element, frames: Keyframe[]) => {
+      try {
+        out.push(el.animate(frames, { duration: DURATION, fill: FILLS }));
+      } catch {
+        /* unsupported in this browser */
+      }
+    };
 
     if (!mobile) {
       // Pill width: hairline -> slit -> circle -> stadium (spec easings).
@@ -194,13 +201,33 @@ export function MoonclockHero() {
     const root = rootRef.current;
     if (!root) return;
     let cancelled = false;
+    let fallbackTimer: ReturnType<typeof setTimeout> | undefined;
 
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       root.classList.add("is-done");
     } else {
-      document.fonts.ready.then(() => {
-        if (!cancelled) animsRef.current = build();
-      });
+      // Start when fonts are ready, but never wait on fonts.ready alone:
+      // race it against 1.2s, and if nothing has started by 3.5s (old
+      // Chrome stalls), finish the hero instead of stranding the hairline.
+      let started = false;
+      fallbackTimer = setTimeout(() => {
+        if (!cancelled && !started) root.classList.add("is-done");
+      }, 3500);
+      const start = () => {
+        if (cancelled || started) return;
+        started = true;
+        try {
+          const built = build();
+          if (built.length) animsRef.current = built;
+          else root.classList.add("is-done");
+        } catch {
+          root.classList.add("is-done");
+        }
+      };
+      Promise.race([
+        document.fonts.ready,
+        new Promise((res) => setTimeout(res, 1200)),
+      ]).then(start, start);
     }
 
     // Recording mode: collapse again at 4.9s like the reference loop.
@@ -210,7 +237,19 @@ export function MoonclockHero() {
     }
 
     // Resize: finish any running animation and reset to the final state.
+    // Load-time jitter (mobile URL bar, old WebViews) must not cancel the
+    // opening animation in its first seconds.
+    const initTime = performance.now();
+    let lastW = window.innerWidth;
+    let lastH = window.innerHeight;
     const onResize = () => {
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      const smallJitter = Math.abs(w - lastW) < 150 && Math.abs(h - lastH) < 150;
+      const young = performance.now() - initTime < 3000;
+      lastW = w;
+      lastH = h;
+      if (smallJitter && young) return;
       runRef.current += 1;
       busyRef.current = false;
       animsRef.current.forEach((a) => a.cancel());
@@ -221,6 +260,7 @@ export function MoonclockHero() {
 
     return () => {
       cancelled = true;
+      if (fallbackTimer) clearTimeout(fallbackTimer);
       runRef.current += 1;
       if (recTimer) clearTimeout(recTimer);
       window.removeEventListener("resize", onResize);
