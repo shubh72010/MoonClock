@@ -43,16 +43,26 @@ body {
   html { scroll-behavior: auto; }
 }
 
-/* reveal on scroll */
-[data-reveal] {
+/* reveal on scroll — hidden start state only when JS is alive (html.js,
+   set by the ES5 inline script in layout.tsx); no-JS / dead-bundle browsers
+   get the final visible state by default. */
+.js [data-reveal] {
   opacity: 0;
   transform: translateY(24px);
   transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
   transition-delay: var(--delay, 0ms);
 }
-[data-reveal].is-visible {
+.js [data-reveal].is-visible {
   opacity: 1;
   transform: translateY(0);
+}
+/* App bundle never booted (old smartboard Chrome): ES5 fallback adds this. */
+html.force-visible [data-reveal],
+html.force-visible .blur-in {
+  opacity: 1 !important;
+  transform: none !important;
+  filter: none !important;
+  transition: none !important;
 }
 
 /* hero load-in */
@@ -60,7 +70,7 @@ body {
   from { opacity: 0; transform: translateY(28px); }
   to { opacity: 1; transform: translateY(0); }
 }
-.hero-rise {
+.js .hero-rise {
   opacity: 0;
   animation: fadeUp 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
@@ -84,12 +94,12 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  [data-reveal] {
+  .js [data-reveal] {
     opacity: 1;
     transform: none;
     transition: none;
   }
-  .hero-rise {
+  .js .hero-rise {
     opacity: 1;
     animation: none;
   }
@@ -152,7 +162,7 @@ details .faq-body > div {
   animation: blurIn 1s cubic-bezier(0.22, 1, 0.36, 1) both;
   animation-delay: var(--d, 0s);
 }
-.blur-in {
+.js .blur-in {
   opacity: 0.001;
   filter: blur(5px);
   transform: translateY(10px);
@@ -162,7 +172,7 @@ details .faq-body > div {
     transform 1s cubic-bezier(0.22, 1, 0.36, 1);
   transition-delay: var(--delay, 0ms);
 }
-.blur-in.is-visible {
+.js .blur-in.is-visible {
   opacity: 1;
   filter: blur(0);
   transform: translateY(0);
@@ -183,7 +193,7 @@ details .faq-body > div {
 }
 @media (prefers-reduced-motion: reduce) {
   .word-in, .product-in, .watermark-in { animation: none; }
-  .blur-in { opacity: 1; filter: none; transform: none; transition: none; }
+  .js .blur-in { opacity: 1; filter: none; transform: none; transition: none; }
 }
 
 /* Essentia-style floating product + JS parallax (see reveal.tsx) */
@@ -227,19 +237,25 @@ details[open] .faq-body > div {
   --mc-muted: #3a3a3a;
   --mc-rule: #a9a9a6;
   position: relative;
-  height: 100svh;
+  height: 100vh;
   overflow: hidden;
   background: #fff;
   color: var(--mc-ink);
   font-family: var(--font-inter), system-ui, sans-serif;
   font-size: var(--fs);
 }
+/* Hero start states live under .js only; the un-gated base is the final
+   state, so a browser that cannot run the WAAPI timeline (or no JS at all)
+   still shows the finished hero. */
+@supports (height: 100svh) {
+  .mc-hero { height: 100svh; }
+}
 .mc-paper {
   position: absolute;
   inset: 0;
   background: var(--mc-paper);
-  opacity: 0;
 }
+.js .mc-paper { opacity: 0; }
 .mc-paper svg {
   display: block;
   width: 100%;
@@ -257,8 +273,8 @@ details[open] .faq-body > div {
   padding: calc(var(--fs) * 0.14) calc(var(--fs) * 0.27) 0;
   font-size: max(12px, calc(var(--fs) * 0.072));
   font-weight: 450;
-  transform: translateY(-140%);
 }
+.js .mc-nav { transform: translateY(-140%); }
 .mc-nav nav {
   display: flex;
   gap: calc(var(--fs) * 0.11);
@@ -287,7 +303,7 @@ details[open] .faq-body > div {
 .mc-word {
   display: flex;
   align-items: center;
-  gap: 0.026em;
+  gap: 0.085em;
   margin: 0;
   font-size: 1em;
   font-weight: 800;
@@ -296,16 +312,18 @@ details[open] .faq-body > div {
   white-space: nowrap;
   color: var(--mc-ink);
 }
+.js .mc-word { gap: 0.026em; }
 .mc-pill {
   position: relative;
   display: block;
   flex: none;
-  width: 0.012em;
+  width: 3.62em;
   height: 1.81em;
   overflow: hidden;
   border-radius: 999px;
   background: #d8d3cf;
 }
+.js .mc-pill { width: 0.012em; }
 .mc-media {
   position: absolute;
   inset: 0;
@@ -324,7 +342,9 @@ details[open] .faq-body > div {
   inset: 0;
   z-index: 2;
   background: #b9b9b9;
+  opacity: 0;
 }
+.js .mc-hairline { opacity: 1; }
 .mc-icons {
   position: absolute;
   inset: 0;
@@ -334,9 +354,10 @@ details[open] .faq-body > div {
   justify-content: space-between;
   padding-inline: 0.24em;
   color: #fff;
-  opacity: 0;
+  opacity: 0.85;
   pointer-events: none;
 }
+.js .mc-icons { opacity: 0; }
 .mc-icons svg {
   display: block;
   flex: none;
@@ -369,8 +390,8 @@ details[open] .faq-body > div {
   align-items: center;
   gap: calc(var(--fs) * 0.12);
   padding: 0 calc(var(--fs) * 0.27) calc(var(--fs) * 0.16);
-  transform: translateY(160%);
 }
+.js .mc-foot { transform: translateY(160%); }
 .mc-foot-copy {
   flex: none;
   width: calc(var(--fs) * 1.42);
@@ -395,9 +416,10 @@ details[open] .faq-body > div {
   flex: 1;
   height: 1px;
   background: var(--mc-rule);
-  transform: scaleX(0);
+  transform: scaleX(1);
   transform-origin: center;
 }
+.js .mc-rule { transform: scaleX(0); }
 .mc-cta {
   flex: none;
   padding: calc(var(--fs) * 0.075) calc(var(--fs) * 0.17);
@@ -431,12 +453,14 @@ details[open] .faq-body > div {
   .mc-stage { top: 47%; }
   .mc-word {
     flex-direction: column;
-    gap: 0.03em;
+    gap: 0.1em;
   }
+  .js .mc-word { gap: 0.03em; }
   .mc-pill {
     width: calc(100vw - 40px);
-    height: 1.5px;
+    height: calc((100vw - 40px) / 1.85);
   }
+  .js .mc-pill { height: 1.5px; }
   .mc-media { object-position: 50% 32%; }
   .mc-hairline {
     top: 50%;

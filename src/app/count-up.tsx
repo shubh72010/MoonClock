@@ -48,7 +48,12 @@ export function CountUp({
   }, [value, duration]);
 
   return (
-    <span ref={ref}>
+    <span
+      ref={ref}
+      data-countup={value}
+      data-prefix={prefix}
+      data-suffix={suffix}
+    >
       {prefix}
       {display.toLocaleString("en-IN")}
       {suffix}

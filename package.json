@@ -2,6 +2,12 @@
   "name": "eco-project",
   "version": "0.1.0",
   "private": true,
+  "browserslist": [
+    "chrome >= 80",
+    "edge >= 80",
+    "firefox >= 78",
+    "safari >= 14"
+  ],
   "scripts": {
     "dev": "next dev",
     "build": "next build",

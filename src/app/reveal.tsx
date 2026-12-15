@@ -4,6 +4,8 @@ import { useEffect } from "react";
 
 export function Reveal() {
   useEffect(() => {
+    // Marker for the ES5 fallback in layout.tsx: React booted, stand down.
+    document.documentElement.classList.add("react-on");
     const els = document.querySelectorAll<HTMLElement>("[data-reveal]");
     const io = new IntersectionObserver(
       (entries) => {
