@@ -1,0 +1,111 @@
+MOON WALL CLOCK — QUESTION BANK: WHAT MA'AM CAN ASK
+For Shubh, Anuj and Kavyansh. Every answer matches the project file,
+slides and website exactly. Numbers: cost ₹950 · price ₹1,299 ·
+profit ₹349 · margin 26.87% · markup 36.74%.
+
+===
+A. PRODUCT — WHAT IS IT?
+
+Q1. What is the Moon Clock?
+Ans: A 30 cm diameter, 4.2 cm deep wall clock with a moon-inspired face — a working clock and décor piece in one object, with a silent quartz movement running on one AA battery.
+
+Q2. Does the moon on the clock show real moon phases?
+Ans: No. The moon is the design — a moonlit face. The clock tells time; it does not track lunar phases.
+
+Q3. Is there a lamp or light in it?
+Ans: No lamp. It is a clock and a décor piece — silent quartz movement, stepping hands once a second, no ticking sound.
+
+Q4. Why a moon design at all?
+Ans: Ordinary clocks only tell time and are easy to ignore. The moon face makes it a statement piece for a room — useful and distinctive at the same time.
+
+===
+B. PROCESS — HOW WAS IT MADE?
+
+Q5. Explain the production process in order.
+Ans: Collect old clock parts and cardboard → prepare the base → shape the round moon body → putti and sanding → painting (grey moon texture, speckled spots, black frame) → drilled holes and engraved numerals fixed one by one → fit mechanism and battery → pack wall-mount kit → polish and final check.
+
+Q6. Which materials were reused, and which were bought new?
+Ans: Reused: the old clock’s mechanism and base, cardboard shaped into the moon body, leftover paint and putti. Bought new only where needed: the silent quartz movement, the AA battery, fresh paint colours, sandpaper and hand tools.
+
+Q7. What went wrong during making, and how did you fix it?
+Ans: A numeral error in the first version — caught and corrected. The face felt flat — fixed with layered moon texture and a matte black bezel. Rough edges and uneven texture — fixed with putti, sandpaper and layered speckle paint.
+
+Q8. Why handmade instead of machine-made?
+Ans: Handmade at every stage is the point: the finishing quality, the story, and the employment. Machines would cut the labour-intensive work that is the heart of this project.
+
+===
+C. ECONOMICS — THE NUMBERS MA'AM WILL TEST
+
+Q9. What is your production cost and selling price?
+Ans: Estimated production cost ₹950 per clock. Selling price ₹1,299. Profit = ₹1,299 − ₹950 = ₹349 per clock.
+
+Q10. What is your profit margin? And your markup? What is the difference?
+Ans: Profit margin is profit on selling price: ₹349 ÷ ₹1,299 = 26.87%. Markup is profit on cost: ₹349 ÷ ₹950 = 36.74%. Same ₹349 — measured against price for margin, against cost for markup.
+
+Q11. Define TVC, TFC and TC. Give your values.
+Ans: TVC is total variable cost — costs that change with quantity, like materials and piece-rate labour. For each clock our TVC is ₹950. TFC is total fixed cost — one-time tools and equipment, shared across all units. TC = TFC + TVC. Profit = Total Revenue − Total Cost.
+
+Q12. What happens to profit at different sales levels?
+Ans: Every clock adds ₹349. 1 clock: ₹349 surplus. 2 clocks: ₹698. 5 clocks: ₹1,745. 10 clocks: ₹3,490. At 50 clocks: ₹17,450 surplus on ₹64,950 revenue.
+
+Q13. How much capital did you start with?
+Ans: ₹780 pooled — seven members at ₹100 each, plus ₹80 extra for materials.
+
+Q14. Why this price? Why not cheaper or costlier?
+Ans: ₹1,299 covers the ₹950 cost and hand assembly, and stays in an affordable gift-and-décor range. Cheaper would erase the margin that pays for the finishing work; costlier would price out the homes and gift buyers we are targeting.
+
+Q15. What is value addition? Give your example.
+Ans: Increasing a product’s usefulness or market value through processing, designing, assembling or improving it. Discarded material worth almost nothing — an old clock, cardboard, leftover paint — became a ₹1,299 product through shaping, painting, detailing and assembly.
+
+Q16. What is revenue per clock?
+Ans: ₹1,299 — at the proposed price, revenue per unit equals the selling price.
+
+===
+D. EMPLOYMENT AND ENVIRONMENT
+
+Q17. How does this project generate employment?
+Ans: Production is labour-intensive, so work spreads across skills: collectors, base-makers/shapers, surface finishers, painters, decorative workers, assemblers, packers, quality checkers and local sellers — more hands as orders grow.
+
+Q18. Is the clock eco-friendly? On what basis?
+Ans: Yes, on materials: most of the product is reused material given new value — old mechanism and base, cardboard body, leftover paint and putti. Fresh resources are bought only where needed, wastage is minimised, and the product is built to last with a replaceable battery and repairable parts.
+
+Q19. What is in the package?
+Ans: The Moon Clock, its silent quartz movement, one AA battery and a wall-mount kit — one box, ready to hang.
+
+===
+E. MARKETING AND CONCLUSION
+
+Q20. Who is your target customer?
+Ans: Design-conscious homeowners furnishing bedrooms, studios and living rooms, and gift buyers looking for distinctive handmade décor.
+
+Q21. How will you sell it?
+Ans: Product demonstrations, school exhibitions, local stalls and word of mouth — showing the making process so customers see the workmanship behind the price. Every clock is checked for mechanism, hands, finish, hanging support and packaging before sale.
+
+Q22. One object, two purchases — explain.
+Ans: A normal clock is only functional; normal décor is only visual. The Moon Clock is bought once but does both jobs: it tells accurate, silent time and acts as a statement décor piece.
+
+Q23. Which economic concepts does this project cover?
+Ans: Production, value addition, resource utilisation, cost (TVC, TFC, TC), pricing, revenue, profit, margin and markup, employment generation and environmental responsibility.
+
+Q24. Who did what in the team?
+Ans: Shubh — concept opening, website and conclusion. Anuj — project lead, build, assembly and finishing, production presentation. Kavyansh — design and final coat, economics presentation. Money questions go to Kavyansh, making questions to Anuj, concept and closing questions to Shubh.
+
+===
+F. RAPID-FIRE — ANSWER IN ONE LINE
+
+Q25. Diameter and depth? — 30 cm across, 4.2 cm deep.
+Q26. Movement? — Silent quartz, steps once a second, no ticking.
+Q27. Battery? — One AA, replaceable.
+Q28. Profit per clock? — ₹349.
+Q29. Margin and markup? — 26.87% margin, 36.74% markup.
+Q30. Surplus on 10 clocks? — ₹3,490. On 5? — ₹1,745.
+Q31. Starting capital? — ₹780 pooled.
+Q32. TC formula? — TC = TFC + TVC.
+Q33. Moon phase tracking? — No, design only.
+Q34. Lamp? — None. Clock and décor only.
+
+===
+G. IF YOU DON'T KNOW — STAY CONFIDENT, NEVER GUESS
+
+Q35. A question outside the project file?
+Ans: "That is outside what we have documented for this project — what we can show you is…" then point to the slide, section or website part that answers the nearest fact. Never invent a number in the hall.
