@@ -21,7 +21,7 @@ export function WhatsappOrder() {
     setError("");
     const dest =
       ORDER_NUMBER || (digits.length === 10 ? `91${digits}` : digits);
-    const text = `Hi Moon Clock! I'd like to order the Moon Clock (₹1,299). Please contact me on ${number.trim()}.`;
+    const text = `Hi Moon Clock! I'd like to order the Moon Clock (₹2,700). Please contact me on ${number.trim()}.`;
     window.open(
       `https://wa.me/${dest}?text=${encodeURIComponent(text)}`,
       "_blank",

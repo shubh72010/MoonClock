@@ -577,6 +577,37 @@ details .faq-body > div {
   fill: var(--stone);
 }
 
+/* Brochures (/brochures): each spread = 3 tri-fold panels imposed on one
+   full-bleed A4-landscape sheet (297 × 210 mm), folds at 100 + 200 mm. */
+@media print {
+  @page { size: A4 landscape; margin: 0; }
+  body { background: #fff !important; }
+  .br-chrome, .br-caption { display: none !important; }
+  .br-page, .br-main {
+    background: #fff !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    max-width: none !important;
+    display: block !important;
+  }
+  html, body { margin: 0 !important; min-height: 0 !important; }
+  .br-main section { margin: 0 !important; }
+  .br-spread {
+    width: 297mm !important;
+    height: 210mm !important;
+    margin: 0 !important;
+    max-width: none !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    grid-template-rows: 100% !important;
+    break-after: page;
+    page-break-after: always;
+  }
+  .br-spread > * { height: 100% !important; min-height: 0 !important; }
+  .br-spread:last-of-type { break-after: auto; page-break-after: auto; }
+}
+
 /* Header: transparent while hero is in view, so the hero black runs under it */
 [data-site-header].on-hero {
   background-color: transparent;
