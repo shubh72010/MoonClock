@@ -4,12 +4,12 @@ import Link from "next/link";
 import { useState } from "react";
 
 // Canonical project numbers (identical in slides, script and site):
-// price ₹2,700 · variable cost ₹950/clock · profit ₹1,750/clock.
+// price ₹2,700 · variable cost ₹1,500/clock · profit ₹1,200/clock.
 // TFC (one-time tools/setup) has no fixed project value — the slider
 // defaults to an illustrative ₹1,000 and moves live during the demo.
 const PRICE = 2700;
-const AVC = 950;
-const PROFIT = PRICE - AVC; // 1750
+const AVC = 1500;
+const PROFIT = PRICE - AVC; // 1200
 const QMAX = 50;
 
 const rs = (n: number) => `₹${Math.round(n).toLocaleString("en-IN")}`;
@@ -176,7 +176,7 @@ export default function Economics() {
             The economics.
           </h1>
           <p className="mt-6 max-w-3xl text-[16px] leading-[1.9] text-muted">
-            Every clock: variable cost ₹950, price ₹2,700, profit ₹1,750. Drag the sliders —
+            Every clock: variable cost ₹1,500, price ₹2,700, profit ₹1,200. Drag the sliders —
             the graphs, table and break-even move live.
           </p>
 
@@ -184,7 +184,7 @@ export default function Economics() {
           <div className="mt-10 grid grid-cols-2 gap-x-8 gap-y-6 sm:grid-cols-3 lg:grid-cols-6">
             {stat("Selling price", rs(PRICE), "per clock")}
             {stat("Variable cost", rs(AVC), "per clock = TVC ÷ Q")}
-            {stat("Profit / clock", rs(PROFIT), "64.81% margin · 184.21% markup")}
+            {stat("Profit / clock", rs(PROFIT), "44.44% margin · 80.00% markup")}
             {stat("Break-even", tfc === 0 ? "1st clock" : `${breakEven} clocks`, "covers one-time TFC")}
             {stat("Total revenue", rs(tr), `at ${q} clocks`)}
             <div className="border-t border-line pt-3">
@@ -249,17 +249,17 @@ export default function Economics() {
               <Legend
                 items={[
                   { label: "TC = TFC + TVC", color: INK },
-                  { label: "TVC = ₹950 × Q", color: BRASS },
+                  { label: "TVC = ₹1,500 × Q", color: BRASS },
                   { label: `TFC = ${rs(tfc)} (one-time)`, color: MUTED, dash: true },
                 ]}
               />
               <p className="mt-3 text-[14px] leading-[1.8] text-muted">
-                TFC never changes with quantity. TVC rises ₹950 with every clock. TC runs exactly
+                TFC never changes with quantity. TVC rises ₹1,500 with every clock. TC runs exactly
                 parallel above TVC — the gap between them is always the fixed cost.
               </p>
               <p className="mt-2 text-[14px] leading-[1.8] text-muted">
                 “Fixed cost stays the same, variable
-                cost rises ₹950 every clock — so total cost rises in parallel. TC = TFC + TVC.”
+                cost rises ₹1,500 every clock — so total cost rises in parallel. TC = TFC + TVC.”
               </p>
             </Card>
 
@@ -275,17 +275,17 @@ export default function Economics() {
               <Legend
                 items={[
                   { label: "TR = ₹2,700 × Q", color: GREEN },
-                  { label: "TC = TFC + ₹950 × Q", color: INK },
+                  { label: "TC = TFC + ₹1,500 × Q", color: INK },
                 ]}
               />
               <p className="mt-3 text-[14px] leading-[1.8] text-muted">
                 {tfc === 0
-                  ? "With no fixed cost, revenue is above cost from the very first clock — every clock adds ₹1,750."
-                  : `Revenue crosses total cost at break-even: ${rs(tfc)} ÷ ₹1,750 ≈ ${breakEven} clocks. Beyond that point, the vertical gap between TR and TC is net profit.`}
+                  ? "With no fixed cost, revenue is above cost from the very first clock — every clock adds ₹1,200."
+                  : `Revenue crosses total cost at break-even: ${rs(tfc)} ÷ ₹1,200 ≈ ${breakEven} clocks. Beyond that point, the vertical gap between TR and TC is net profit.`}
               </p>
               <p className="mt-2 text-[14px] leading-[1.8] text-muted">
                 “Profit begins where revenue passes
-                total cost. After break-even, every extra clock adds the full ₹1,750.”
+                total cost. After break-even, every extra clock adds the full ₹1,200.”
               </p>
             </Card>
 
@@ -303,17 +303,17 @@ export default function Economics() {
               <Legend
                 items={[
                   { label: "ATC = TC ÷ Q", color: INK },
-                  { label: `AVC = ₹950 flat`, color: BRASS, dash: true },
+                  { label: `AVC = ₹1,500 flat`, color: BRASS, dash: true },
                   { label: "Price = ₹2,700 flat", color: GREEN },
                 ]}
               />
               <p className="mt-3 text-[14px] leading-[1.8] text-muted">
                 At {q} clocks, average cost is {rs(atc)} per clock. As Q grows, the one-time {rs(tfc)}{" "}
-                spreads thinner, so ATC slides down toward ₹950 — never below it.
+                spreads thinner, so ATC slides down toward ₹1,500 — never below it.
               </p>
               <p className="mt-2 text-[14px] leading-[1.8] text-muted">
                 “Average cost falls because fixed
-                cost spreads over more clocks — but it can never fall below the ₹950 variable cost.”
+                cost spreads over more clocks — but it can never fall below the ₹1,500 variable cost.”
               </p>
             </Card>
 
@@ -356,11 +356,11 @@ export default function Economics() {
                 </text>
               </svg>
               <p className="mt-3 text-[14px] leading-[1.8] text-muted">
-                Gross gain is always ₹1,750 a clock (1 → ₹1,750 · 2 → ₹3,500 · 5 → ₹8,750 · 10 → ₹17,500 ·
-                50 → ₹87,500). Net profit above subtracts the one-time fixed cost.
+                Gross gain is always ₹1,200 a clock (1 → ₹1,200 · 2 → ₹2,400 · 5 → ₹6,000 · 10 → ₹12,000 ·
+                50 → ₹60,000). Net profit above subtracts the one-time fixed cost.
               </p>
               <p className="mt-2 text-[14px] leading-[1.8] text-muted">
-                “Each clock adds ₹1,750 — double the
+                “Each clock adds ₹1,200 — double the
                 clocks, double the profit. Fixed cost is recovered just once, at break-even.”
               </p>
             </Card>
@@ -369,7 +369,7 @@ export default function Economics() {
           <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_1.4fr]">
             <Card title="Where the ₹2,700 goes">
               <div className="flex items-center gap-6">
-                <svg viewBox="0 0 200 200" className="h-44 w-44 flex-none" role="img" aria-label="Price split: cost 950 rupees, profit 1750 rupees">
+                <svg viewBox="0 0 200 200" className="h-44 w-44 flex-none" role="img" aria-label="Price split: cost 1500 rupees, profit 1200 rupees">
                   <circle cx="100" cy="100" r="80" fill="none" stroke={GREEN} strokeWidth="26" />
                   <circle
                     cx="100"
@@ -390,12 +390,12 @@ export default function Economics() {
                 </svg>
                 <div className="text-[14px] leading-[1.9] text-muted">
                   <p>
-                    <span className="font-semibold text-ink">Cost ₹950 — 35.2%.</span> Materials, quartz
+                    <span className="font-semibold text-ink">Cost ₹1,500 — 55.6%.</span> Materials, quartz
                     movement, paint, putti, finishing labour.
                   </p>
                   <p className="mt-2">
-                    <span className="font-semibold text-ink">Profit ₹1,750 — 64.8%.</span> Margin on price;
-                    184.2% markup on cost.
+                    <span className="font-semibold text-ink">Profit ₹1,200 — 44.4%.</span> Margin on price;
+                    80.0% markup on cost.
                   </p>
                 </div>
               </div>
@@ -427,7 +427,7 @@ export default function Economics() {
                 </table>
               </div>
               <p className="mt-3 text-[13px] text-muted">
-                Formulas: TVC = 950 × Q · TC = TFC + TVC · TR = 2,700 × Q · Profit = TR − TC. Starting
+                Formulas: TVC = 1500 × Q · TC = TFC + TVC · TR = 2,700 × Q · Profit = TR − TC. Starting
                 capital pooled: ₹780 (7 × ₹100 + ₹80 materials).
               </p>
             </Card>

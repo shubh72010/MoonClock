@@ -31,7 +31,7 @@ const valuePoints: {
   },
   {
     label: "Cost & production",
-    text: "Priced at ₹2,700 (cost ₹950, profit ₹1,750) with a simple, reliable quartz movement — keeping production cost-effective and efficient.",
+    text: "Priced at ₹2,700 (cost ₹1,500, profit ₹1,200) with a simple, reliable quartz movement — keeping production cost-effective and efficient.",
   },
   {
     label: "Employment & impact",
@@ -418,10 +418,10 @@ export default function Home() {
               </p>
               <div className="mt-5 flex flex-wrap gap-x-5 gap-y-1 text-[13px] text-ink/75 sm:mt-7 sm:gap-2 sm:text-ink/80">
                 <span className="sm:rounded-full sm:bg-white/50 sm:px-3.5 sm:py-1.5">
-                  Cost to make · ₹950
+                  Cost to make · ₹1,500
                 </span>
                 <span className="sm:rounded-full sm:bg-white/50 sm:px-3.5 sm:py-1.5">
-                  Profit · ₹1,750 · 64.8% margin
+                  Profit · ₹1,200 · 44.4% margin
                 </span>
               </div>
               <p className="mt-5 text-[13px] text-ink/70 sm:mt-6 sm:text-ink/55">
