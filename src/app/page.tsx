@@ -31,7 +31,7 @@ const valuePoints: {
   },
   {
     label: "Cost & production",
-    text: "Priced at ₹2,700 (cost ₹1,500, profit ₹1,200) with a simple, reliable quartz movement — keeping production cost-effective and efficient.",
+    text: "Priced at ₹3,499 (cost ₹1,500, profit ₹1,999) with a simple, reliable quartz movement — keeping production cost-effective and efficient.",
   },
   {
     label: "Employment & impact",
@@ -297,7 +297,7 @@ export default function Home() {
                 </h2>
               </div>
               <p className="max-w-2xl text-[15.5px] leading-[1.7] text-muted sm:text-[17px] sm:leading-[1.9] lg:pt-12">
-                The Moon Clock is sold at <span className="text-ink">₹2,700</span> — a
+                The Moon Clock is sold at <span className="text-ink">₹3,499</span> — a
                 price that balances quality and affordability. It’s a
                 sellable, eco-friendly home decor product that gives buyers
                 function and beauty in one purchase, while supporting
@@ -410,7 +410,7 @@ export default function Home() {
                 data-drift-x="56"
                 className="text-[56px] leading-none font-medium tracking-[-0.035em] text-ink sm:mt-4 sm:text-[96px] sm:tracking-[-0.04em]"
               >
-                <CountUp value={2700} prefix="₹" />
+                <CountUp value={3499} prefix="₹" />
               </p>
               <p className="mt-4 max-w-md text-[15px] leading-[1.7] text-ink/70 sm:mt-5 sm:text-[15px] sm:leading-[1.8]">
                 Priced to cover materials and hand assembly while staying
@@ -421,7 +421,7 @@ export default function Home() {
                   Cost to make · ₹1,500
                 </span>
                 <span className="sm:rounded-full sm:bg-white/50 sm:px-3.5 sm:py-1.5">
-                  Profit · ₹1,200 · 44.4% margin
+                  Profit · ₹1,999 · 57.1% margin
                 </span>
               </div>
               <p className="mt-5 text-[13px] text-ink/70 sm:mt-6 sm:text-ink/55">

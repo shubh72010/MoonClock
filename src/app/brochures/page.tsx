@@ -142,7 +142,7 @@ export default function Brochures() {
                 Taking the familiar for the unknown.
               </p>
               <p className="mt-2 text-[8px] tracking-[0.18em] uppercase opacity-50">
-                Silent quartz · 30 cm · ₹2,700
+                Silent quartz · 30 cm · ₹3,499
               </p>
             </div>
             {/* back cover (6) */}
@@ -179,7 +179,7 @@ export default function Brochures() {
                 Taking the familiar for the unknown.
               </p>
               <p className="mt-1 text-[8px] tracking-[0.18em] uppercase opacity-50">
-                Moonlight / No. 01 · ₹2,700
+                Moonlight / No. 01 · ₹3,499
               </p>
             </div>
           </div>
@@ -241,7 +241,7 @@ export default function Brochures() {
                   ["Diameter", "30 cm"],
                   ["Movement", "Silent quartz"],
                   ["Power", "1 × AA battery"],
-                  ["Price", "₹2,700"],
+                  ["Price", "₹3,499"],
                 ].map(([k, v]) => (
                   <div key={k} className="flex items-baseline justify-between border-b border-black/15 py-2">
                     <dt className="opacity-60">{k}</dt>
@@ -282,7 +282,7 @@ export default function Brochures() {
                 <li>04 — Silent by design</li>
                 <li>13 — Moon on schedule</li>
                 <li>19 — In the package</li>
-                <li>22 — Priced with purpose · ₹2,700</li>
+                <li>22 — Priced with purpose · ₹3,499</li>
               </ul>
               <p className="mt-auto pt-8 text-[10px] font-medium tracking-[0.18em] uppercase">
                 themoonclock.vercel.app
@@ -299,7 +299,7 @@ export default function Brochures() {
                   The Moon Clock
                 </p>
                 <p className="mt-1 text-[36px] leading-none font-extrabold tracking-[-0.03em]">
-                  ₹2,700
+                  ₹3,499
                 </p>
                 <p className="mt-2 text-[12px] text-white/70">
                   Silent quartz · 30 cm · Hand-assembled
@@ -325,7 +325,7 @@ export default function Brochures() {
                 Moonlight
               </h3>
               <p className="mt-4 max-w-[30ch] text-[12px] leading-[1.6] font-semibold">
-                Silent by design · Moon on schedule · ₹2,700
+                Silent by design · Moon on schedule · ₹3,499
               </p>
               <div className="relative mt-auto pt-8">
                 <img
@@ -394,7 +394,7 @@ export default function Brochures() {
                     ["04", "Silent by design", "No ticking, ever."],
                     ["13", "Moon on schedule", "The story behind the face."],
                     ["19", "In the package", "Clock, movement, mount kit."],
-                    ["22", "Priced with purpose", "₹2,700 — hand-assembled, silent quartz."],
+                    ["22", "Priced with purpose", "₹3,499 — hand-assembled, silent quartz."],
                   ].map(([pg, t, d]) => (
                     <li key={pg} className="flex gap-3">
                       <span className="font-extrabold">{pg}</span>
@@ -424,7 +424,7 @@ export default function Brochures() {
               <p className={tiny}>At a glance</p>
               <div className="mt-8 space-y-6">
                 {[
-                  ["₹2,700", "Planned price"],
+                  ["₹3,499", "Planned price"],
                   ["Silent quartz", "Movement — no ticking"],
                   ["30 cm", "Moonlit face, 4.2 cm deep"],
                 ].map(([v, l]) => (
@@ -449,7 +449,7 @@ export default function Brochures() {
                   ["Company", "Moonlight"],
                   ["Product", "Moon Clock"],
                   ["Website", "themoonclock.vercel.app"],
-                  ["Price", "₹2,700"],
+                  ["Price", "₹3,499"],
                 ].map(([k, v]) => (
                   <div key={k} className="flex items-baseline justify-between gap-4 border-b border-black/10 py-2.5">
                     <dt className="text-neutral-500">{k}</dt>
@@ -484,7 +484,7 @@ export default function Brochures() {
               </p>
               <div className="relative mt-auto flex gap-8 pt-10">
                 {[
-                  ["₹2,700", "Price"],
+                  ["₹3,499", "Price"],
                   ["Silent quartz", "Movement"],
                   ["30 cm", "Moonlit face"],
                 ].map(([v, l]) => (
@@ -548,7 +548,7 @@ export default function Brochures() {
               </p>
               <div className="relative mt-8 grid grid-cols-2 gap-x-6 gap-y-6 sm:mt-10">
                 {[
-                  ["₹2,700", "Planned price"],
+                  ["₹3,499", "Planned price"],
                   ["30 cm", "Moonlit face, 4.2 cm deep"],
                   ["Silent quartz", "Movement — no ticking"],
                   ["1 × AA", "Replaceable battery"],
@@ -703,7 +703,7 @@ export default function Brochures() {
         </section>
 
         <footer className="br-chrome flex flex-wrap items-center justify-between gap-3 px-1 pb-6 text-[12px] text-neutral-500">
-          <p>Each PDF = 2 A4 landscape sheets (297 × 210 mm, full-bleed), tri-fold: outside (flap 5 · back 6 · cover 1) + inside (2 · 3 · 4) — 3 panels per sheet (100 / 100 / 97 mm), fold at 100 mm + 200 mm · Moonlight · themoonclock.vercel.app · ₹2,700</p>
+          <p>Each PDF = 2 A4 landscape sheets (297 × 210 mm, full-bleed), tri-fold: outside (flap 5 · back 6 · cover 1) + inside (2 · 3 · 4) — 3 panels per sheet (100 / 100 / 97 mm), fold at 100 mm + 200 mm · Moonlight · themoonclock.vercel.app · ₹3,499</p>
           <Link href="/" className="rounded-full bg-black px-4 py-2 font-medium text-white transition hover:bg-neutral-700">
             ← Back to product
           </Link>

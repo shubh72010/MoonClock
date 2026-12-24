@@ -2,10 +2,9 @@
 
 import { useState } from "react";
 
-// TODO: set to the shop's WhatsApp number in international format (digits
-// only, e.g. "919876543210"). Until then orders open a chat to the number
-// the customer typed in, with the order message prefilled.
-const ORDER_NUMBER = "";
+// Shop's WhatsApp number, international format, digits only (+91 92054 36586).
+// Orders open a chat to this number, with the customer's number in the message.
+const ORDER_NUMBER = "919205436586";
 
 export function WhatsappOrder() {
   const [number, setNumber] = useState("");
@@ -21,7 +20,7 @@ export function WhatsappOrder() {
     setError("");
     const dest =
       ORDER_NUMBER || (digits.length === 10 ? `91${digits}` : digits);
-    const text = `Hi Moon Clock! I'd like to order the Moon Clock (₹2,700). Please contact me on ${number.trim()}.`;
+    const text = `Hi Moon Clock! I'd like to order the Moon Clock (₹3,499). Please contact me on ${number.trim()}.`;
     window.open(
       `https://wa.me/${dest}?text=${encodeURIComponent(text)}`,
       "_blank",
